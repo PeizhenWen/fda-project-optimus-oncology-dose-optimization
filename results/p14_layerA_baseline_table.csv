@@ -1,0 +1,31 @@
+period,characteristic,oncology_n,oncology_pct_or_med,control_n,control_pct_or_med,smd
+Overall (2015–2026),Phase I (%),31010,29.9,10961,35.3,-0.116
+Overall (2015–2026),Phase I/II (%),31010,17.3,10961,10.0,0.212
+Overall (2015–2026),Phase II (%),31010,52.9,10961,54.7,-0.036
+Overall (2015–2026),Industry-sponsored (%),31010,35.0,10961,58.8,-0.491
+Overall (2015–2026),US-participating (%),31010,43.2,10961,43.3,-0.002
+Overall (2015–2026),Confirmed Ex-US (%),31010,49.4,10961,50.6,-0.024
+Overall (2015–2026),Unspecified location (%),31010,7.3,10961,6.1,0.051
+Overall (2015–2026),Randomized allocation (%),31010,21.0,10961,72.9,-1.217
+Overall (2015–2026),Median registered enrollment (IQR),29568,42 (22–87),10491,50 (24–105),-0.136
+Overall (2015–2026),"Median registered primary completion, mo (IQR)",30639,33.0 (21.6–49.7),10706,18.6 (10.0–32.4),0.644
+Pre-2022 (2015–2021),Phase I (%),16290,31.1,5853,34.5,-0.072
+Pre-2022 (2015–2021),Phase I/II (%),16290,16.8,5853,9.2,0.228
+Pre-2022 (2015–2021),Phase II (%),16290,52.1,5853,56.3,-0.085
+Pre-2022 (2015–2021),Industry-sponsored (%),16290,34.7,5853,56.7,-0.452
+Pre-2022 (2015–2021),US-participating (%),16290,50.2,5853,46.7,0.069
+Pre-2022 (2015–2021),Confirmed Ex-US (%),16290,45.1,5853,47.8,-0.054
+Pre-2022 (2015–2021),Unspecified location (%),16290,4.7,5853,5.5,-0.036
+Pre-2022 (2015–2021),Randomized allocation (%),16290,20.8,5853,73.2,-1.235
+Pre-2022 (2015–2021),Median registered enrollment (IQR),15418,39 (19–78),5563,43 (21–94),-0.141
+Pre-2022 (2015–2021),"Median registered primary completion, mo (IQR)",16098,37.8 (23.9–59.9),5735,19.5 (9.9–36.0),0.718
+Post-2022 (2022–2026),Phase I (%),14720,28.5,5108,36.3,-0.166
+Post-2022 (2022–2026),Phase I/II (%),14720,17.8,5108,11.0,0.195
+Post-2022 (2022–2026),Phase II (%),14720,53.6,5108,52.7,0.018
+Post-2022 (2022–2026),Industry-sponsored (%),14720,35.4,5108,61.3,-0.537
+Post-2022 (2022–2026),US-participating (%),14720,35.5,5108,39.4,-0.08
+Post-2022 (2022–2026),Confirmed Ex-US (%),14720,54.2,5108,53.8,0.006
+Post-2022 (2022–2026),Unspecified location (%),14720,10.3,5108,6.8,0.128
+Post-2022 (2022–2026),Randomized allocation (%),14720,21.2,5108,72.5,-1.197
+Post-2022 (2022–2026),Median registered enrollment (IQR),14150,47 (27–98),4928,60 (28–120),-0.134
+Post-2022 (2022–2026),"Median registered primary completion, mo (IQR)",14541,28.0 (19.6–41.1),4971,17.8 (10.0–29.1),0.598

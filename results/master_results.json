@@ -1,0 +1,3412 @@
+{
+  "article": "FDA Project Optimus Adoption and Dose Reductions Reported in Oncology Drug Labels, 2015-2026",
+  "version": "2.0",
+  "generated_utc": "2026-12-29T01:17:35.072421Z",
+  "study_window": "2015-01-01 to 2026-12-14",
+  "strict_4_pillar_zero_faers": true,
+  "layerA_cohort": {
+    "non_oncology_purged_n": 1628,
+    "oncology_all_interventional_n": 32424,
+    "oncology_drug_bio_primary_n": 31010,
+    "oncology_pre_optimus_n": 16290,
+    "oncology_post_optimus_n": 14720,
+    "oncology_unspecified_region_n": 2277,
+    "oncology_confirmed_ex_us_n": 15323,
+    "nononcology_did_control_n": 10961,
+    "nononcology_pre_n": 5853,
+    "nononcology_post_n": 5108,
+    "onc_pre_exp_opt_n": 103,
+    "onc_pre_exp_opt_pct": 0.63,
+    "onc_post_exp_opt_n": 303,
+    "onc_post_exp_opt_pct": 2.06,
+    "onc_post_exp_opt_no_tm_n": 302,
+    "onc_post_exp_opt_no_tm_pct": 2.05,
+    "onc_post_optimus_tm_only_n": 1,
+    "onc_post_exp_opt_strict_neutral_n": 301,
+    "onc_pre_exp_rdo_pct": 0.14,
+    "onc_post_exp_rdo_pct": 0.66,
+    "nononc_pre_exp_opt_pct": 0.63,
+    "nononc_post_exp_opt_pct": 0.76,
+    "nononc_pre_broad_opt_pct": 16.66,
+    "nononc_post_broad_opt_pct": 16.66,
+    "onc_pre_strict_rdo_n": 368,
+    "onc_pre_strict_rdo_pct": 2.26,
+    "onc_post_strict_rdo_n": 364,
+    "onc_post_strict_rdo_pct": 2.47,
+    "onc_pre_pure_rdo_pct": 2.15,
+    "onc_post_pure_rdo_pct": 2.01,
+    "onc_pre_broad_opt_n": 2089,
+    "onc_pre_broad_opt_pct": 12.82,
+    "onc_post_broad_opt_n": 2483,
+    "onc_post_broad_opt_pct": 16.87,
+    "nononc_pre_strict_rdo_pct": 15.33,
+    "nononc_post_strict_rdo_pct": 13.84,
+    "onc_pre_model_assist_pct": 0.54,
+    "onc_post_model_assist_pct": 0.79,
+    "onc_pre_trad_3p3_pct": 10.58,
+    "onc_post_trad_3p3_pct": 8.97,
+    "by_phase": {
+      "Phase I": {
+        "n_total": 9264,
+        "pre_n": 5064,
+        "pre_exp_opt_n": 55,
+        "pre_exp_opt_pct": 1.09,
+        "post_n": 4200,
+        "post_exp_opt_n": 135,
+        "post_exp_opt_pct": 3.21,
+        "pre_rdo_n": 80,
+        "pre_rdo_pct": 1.58,
+        "post_rdo_n": 63,
+        "post_rdo_pct": 1.5,
+        "pre_broad_pct": 22.83,
+        "post_broad_pct": 30.48,
+        "med_enr_rdo": 48.0,
+        "med_enr_nonrdo": 29.0
+      },
+      "Phase I/II": {
+        "n_total": 5357,
+        "pre_n": 2733,
+        "pre_exp_opt_n": 31,
+        "pre_exp_opt_pct": 1.13,
+        "post_n": 2624,
+        "post_exp_opt_n": 122,
+        "post_exp_opt_pct": 4.65,
+        "pre_rdo_n": 88,
+        "pre_rdo_pct": 3.22,
+        "post_rdo_n": 100,
+        "post_rdo_pct": 3.81,
+        "pre_broad_pct": 24.15,
+        "post_broad_pct": 35.1,
+        "med_enr_rdo": 98.5,
+        "med_enr_nonrdo": 50.0
+      },
+      "Phase II": {
+        "n_total": 16389,
+        "pre_n": 8493,
+        "pre_exp_opt_n": 17,
+        "pre_exp_opt_pct": 0.2,
+        "post_n": 7896,
+        "post_exp_opt_n": 46,
+        "post_exp_opt_pct": 0.58,
+        "pre_rdo_n": 200,
+        "pre_rdo_pct": 2.35,
+        "post_rdo_n": 201,
+        "post_rdo_pct": 2.55,
+        "pre_broad_pct": 3.21,
+        "post_broad_pct": 3.57,
+        "med_enr_rdo": 103.0,
+        "med_enr_nonrdo": 47.0
+      }
+    },
+    "by_sponsor": {
+      "Academic/IIT": {
+        "n_total": 20144,
+        "pre_n": 10630,
+        "pre_exp_opt_n": 26,
+        "pre_exp_opt_pct": 0.24,
+        "post_n": 9514,
+        "post_exp_opt_n": 34,
+        "post_exp_opt_pct": 0.36,
+        "pre_rdo_n": 145,
+        "pre_rdo_pct": 1.36,
+        "post_rdo_n": 81,
+        "post_rdo_pct": 0.85,
+        "pre_broad_pct": 5.29,
+        "post_broad_pct": 6.34,
+        "med_enr_rdo": 68.0,
+        "med_enr_nonrdo": 37.0
+      },
+      "Industry": {
+        "n_total": 10866,
+        "pre_n": 5660,
+        "pre_exp_opt_n": 77,
+        "pre_exp_opt_pct": 1.36,
+        "post_n": 5206,
+        "post_exp_opt_n": 269,
+        "post_exp_opt_pct": 5.17,
+        "pre_rdo_n": 223,
+        "pre_rdo_pct": 3.94,
+        "post_rdo_n": 283,
+        "post_rdo_pct": 5.44,
+        "pre_broad_pct": 26.98,
+        "post_broad_pct": 36.11,
+        "med_enr_rdo": 101.0,
+        "med_enr_nonrdo": 58.0
+      }
+    },
+    "by_region": {
+      "Asia-Pacific-Only (Ex-US)": {
+        "n_total": 10896,
+        "pre_n": 4532,
+        "pre_exp_opt_n": 17,
+        "pre_exp_opt_pct": 0.38,
+        "post_n": 6364,
+        "post_exp_opt_n": 68,
+        "post_exp_opt_pct": 1.07,
+        "pre_rdo_n": 68,
+        "pre_rdo_pct": 1.5,
+        "post_rdo_n": 94,
+        "post_rdo_pct": 1.48,
+        "pre_broad_pct": 9.16,
+        "post_broad_pct": 14.11,
+        "med_enr_rdo": 84.0,
+        "med_enr_nonrdo": 45.0
+      },
+      "Europe-Only (Ex-US)": {
+        "n_total": 3306,
+        "pre_n": 2193,
+        "pre_exp_opt_n": 4,
+        "pre_exp_opt_pct": 0.18,
+        "post_n": 1113,
+        "post_exp_opt_n": 3,
+        "post_exp_opt_pct": 0.27,
+        "pre_rdo_n": 44,
+        "pre_rdo_pct": 2.01,
+        "post_rdo_n": 15,
+        "post_rdo_pct": 1.35,
+        "pre_broad_pct": 7.02,
+        "post_broad_pct": 8.45,
+        "med_enr_rdo": 85.0,
+        "med_enr_nonrdo": 41.0
+      },
+      "Other / Multi-Region Ex-US": {
+        "n_total": 1121,
+        "pre_n": 627,
+        "pre_exp_opt_n": 2,
+        "pre_exp_opt_pct": 0.32,
+        "post_n": 494,
+        "post_exp_opt_n": 7,
+        "post_exp_opt_pct": 1.42,
+        "pre_rdo_n": 19,
+        "pre_rdo_pct": 3.03,
+        "post_rdo_n": 14,
+        "post_rdo_pct": 2.83,
+        "pre_broad_pct": 7.97,
+        "post_broad_pct": 10.12,
+        "med_enr_rdo": 70.0,
+        "med_enr_nonrdo": 41.0
+      },
+      "US-Participating (FDA IND)": {
+        "n_total": 13410,
+        "pre_n": 8180,
+        "pre_exp_opt_n": 78,
+        "pre_exp_opt_pct": 0.95,
+        "post_n": 5230,
+        "post_exp_opt_n": 213,
+        "post_exp_opt_pct": 4.07,
+        "pre_rdo_n": 218,
+        "pre_rdo_pct": 2.67,
+        "post_rdo_n": 212,
+        "post_rdo_pct": 4.05,
+        "pre_broad_pct": 17.16,
+        "post_broad_pct": 24.51,
+        "med_enr_rdo": 97.0,
+        "med_enr_nonrdo": 36.0
+      },
+      "Unspecified": {
+        "n_total": 2277,
+        "pre_n": 758,
+        "pre_exp_opt_n": 2,
+        "pre_exp_opt_pct": 0.26,
+        "post_n": 1519,
+        "post_exp_opt_n": 12,
+        "post_exp_opt_pct": 0.79,
+        "pre_rdo_n": 19,
+        "pre_rdo_pct": 2.51,
+        "post_rdo_n": 29,
+        "post_rdo_pct": 1.91,
+        "pre_broad_pct": 8.71,
+        "post_broad_pct": 10.47,
+        "med_enr_rdo": 115.0,
+        "med_enr_nonrdo": 49.0
+      }
+    },
+    "by_us_x_industry": {
+      "Ex-US Academic/IIT": {
+        "n_total": 12277,
+        "pre_n": 5736,
+        "pre_exp_opt_n": 9,
+        "pre_exp_opt_pct": 0.16,
+        "post_n": 6541,
+        "post_exp_opt_n": 17,
+        "post_exp_opt_pct": 0.26,
+        "pre_rdo_n": 74,
+        "pre_rdo_pct": 1.29,
+        "post_rdo_n": 48,
+        "post_rdo_pct": 0.73,
+        "pre_broad_pct": 4.25,
+        "post_broad_pct": 5.03,
+        "med_enr_rdo": 88.5,
+        "med_enr_nonrdo": 43.0
+      },
+      "Ex-US Industry": {
+        "n_total": 5323,
+        "pre_n": 2374,
+        "pre_exp_opt_n": 16,
+        "pre_exp_opt_pct": 0.67,
+        "post_n": 2949,
+        "post_exp_opt_n": 73,
+        "post_exp_opt_pct": 2.48,
+        "pre_rdo_n": 76,
+        "pre_rdo_pct": 3.2,
+        "post_rdo_n": 104,
+        "post_rdo_pct": 3.53,
+        "pre_broad_pct": 18.58,
+        "post_broad_pct": 29.57,
+        "med_enr_rdo": 80.0,
+        "med_enr_nonrdo": 50.0
+      },
+      "US-Participating Academic/IIT": {
+        "n_total": 7867,
+        "pre_n": 4894,
+        "pre_exp_opt_n": 17,
+        "pre_exp_opt_pct": 0.35,
+        "post_n": 2973,
+        "post_exp_opt_n": 17,
+        "post_exp_opt_pct": 0.57,
+        "pre_rdo_n": 71,
+        "pre_rdo_pct": 1.45,
+        "post_rdo_n": 33,
+        "post_rdo_pct": 1.11,
+        "pre_broad_pct": 6.5,
+        "post_broad_pct": 9.22,
+        "med_enr_rdo": 52.0,
+        "med_enr_nonrdo": 28.0
+      },
+      "US-Participating Industry": {
+        "n_total": 5543,
+        "pre_n": 3286,
+        "pre_exp_opt_n": 61,
+        "pre_exp_opt_pct": 1.86,
+        "post_n": 2257,
+        "post_exp_opt_n": 196,
+        "post_exp_opt_pct": 8.68,
+        "pre_rdo_n": 147,
+        "pre_rdo_pct": 4.47,
+        "post_rdo_n": 179,
+        "post_rdo_pct": 7.93,
+        "pre_broad_pct": 33.05,
+        "post_broad_pct": 44.66,
+        "med_enr_rdo": 123.0,
+        "med_enr_nonrdo": 64.0
+      }
+    },
+    "by_us_x_industry_confirmed_loc": {
+      "Confirmed Ex-US Academic/IIT": {
+        "n_total": 10588,
+        "pre_n": 5184,
+        "pre_exp_opt_n": 9,
+        "pre_exp_opt_pct": 0.17,
+        "post_n": 5404,
+        "post_exp_opt_n": 16,
+        "post_exp_opt_pct": 0.3,
+        "pre_rdo_n": 68,
+        "pre_rdo_pct": 1.31,
+        "post_rdo_n": 38,
+        "post_rdo_pct": 0.7,
+        "pre_broad_pct": 4.26,
+        "post_broad_pct": 5.07,
+        "med_enr_rdo": 87.0,
+        "med_enr_nonrdo": 43.0
+      },
+      "Confirmed Ex-US Industry": {
+        "n_total": 4735,
+        "pre_n": 2168,
+        "pre_exp_opt_n": 14,
+        "pre_exp_opt_pct": 0.65,
+        "post_n": 2567,
+        "post_exp_opt_n": 62,
+        "post_exp_opt_pct": 2.42,
+        "pre_rdo_n": 63,
+        "pre_rdo_pct": 2.91,
+        "post_rdo_n": 85,
+        "post_rdo_pct": 3.31,
+        "pre_broad_pct": 18.36,
+        "post_broad_pct": 29.92,
+        "med_enr_rdo": 79.0,
+        "med_enr_nonrdo": 48.0
+      },
+      "US-Participating Academic/IIT": {
+        "n_total": 7867,
+        "pre_n": 4894,
+        "pre_exp_opt_n": 17,
+        "pre_exp_opt_pct": 0.35,
+        "post_n": 2973,
+        "post_exp_opt_n": 17,
+        "post_exp_opt_pct": 0.57,
+        "pre_rdo_n": 71,
+        "pre_rdo_pct": 1.45,
+        "post_rdo_n": 33,
+        "post_rdo_pct": 1.11,
+        "pre_broad_pct": 6.5,
+        "post_broad_pct": 9.22,
+        "med_enr_rdo": 52.0,
+        "med_enr_nonrdo": 28.0
+      },
+      "US-Participating Industry": {
+        "n_total": 5543,
+        "pre_n": 3286,
+        "pre_exp_opt_n": 61,
+        "pre_exp_opt_pct": 1.86,
+        "post_n": 2257,
+        "post_exp_opt_n": 196,
+        "post_exp_opt_pct": 8.68,
+        "pre_rdo_n": 147,
+        "pre_rdo_pct": 4.47,
+        "post_rdo_n": 179,
+        "post_rdo_pct": 7.93,
+        "pre_broad_pct": 33.05,
+        "post_broad_pct": 44.66,
+        "med_enr_rdo": 123.0,
+        "med_enr_nonrdo": 64.0
+      }
+    },
+    "by_modality": {
+      "Antibody-Drug Conjugate (ADC)": {
+        "n_total": 1092,
+        "pre_n": 369,
+        "pre_exp_opt_n": 7,
+        "pre_exp_opt_pct": 1.9,
+        "post_n": 723,
+        "post_exp_opt_n": 24,
+        "post_exp_opt_pct": 3.32,
+        "pre_rdo_n": 18,
+        "pre_rdo_pct": 4.88,
+        "post_rdo_n": 24,
+        "post_rdo_pct": 3.32,
+        "pre_broad_pct": 24.66,
+        "post_broad_pct": 19.36,
+        "med_enr_rdo": 179.5,
+        "med_enr_nonrdo": 60.0
+      },
+      "Bispecific / T-Cell Engager": {
+        "n_total": 814,
+        "pre_n": 191,
+        "pre_exp_opt_n": 4,
+        "pre_exp_opt_pct": 2.09,
+        "post_n": 623,
+        "post_exp_opt_n": 14,
+        "post_exp_opt_pct": 2.25,
+        "pre_rdo_n": 2,
+        "pre_rdo_pct": 1.05,
+        "post_rdo_n": 7,
+        "post_rdo_pct": 1.12,
+        "pre_broad_pct": 29.32,
+        "post_broad_pct": 17.34,
+        "med_enr_rdo": 110.0,
+        "med_enr_nonrdo": 50.0
+      },
+      "Cell/Gene Therapy": {
+        "n_total": 4250,
+        "pre_n": 1997,
+        "pre_exp_opt_n": 12,
+        "pre_exp_opt_pct": 0.6,
+        "post_n": 2253,
+        "post_exp_opt_n": 20,
+        "post_exp_opt_pct": 0.89,
+        "pre_rdo_n": 23,
+        "pre_rdo_pct": 1.15,
+        "post_rdo_n": 20,
+        "post_rdo_pct": 0.89,
+        "pre_broad_pct": 10.52,
+        "post_broad_pct": 13.23,
+        "med_enr_rdo": 126.0,
+        "med_enr_nonrdo": 36.5
+      },
+      "Cytotoxic / Other": {
+        "n_total": 6339,
+        "pre_n": 3500,
+        "pre_exp_opt_n": 13,
+        "pre_exp_opt_pct": 0.37,
+        "post_n": 2839,
+        "post_exp_opt_n": 72,
+        "post_exp_opt_pct": 2.54,
+        "pre_rdo_n": 77,
+        "pre_rdo_pct": 2.2,
+        "post_rdo_n": 73,
+        "post_rdo_pct": 2.57,
+        "pre_broad_pct": 11.0,
+        "post_broad_pct": 19.23,
+        "med_enr_rdo": 66.0,
+        "med_enr_nonrdo": 40.0
+      },
+      "Immune Checkpoint Inhibitor": {
+        "n_total": 6447,
+        "pre_n": 3623,
+        "pre_exp_opt_n": 21,
+        "pre_exp_opt_pct": 0.58,
+        "post_n": 2824,
+        "post_exp_opt_n": 52,
+        "post_exp_opt_pct": 1.84,
+        "pre_rdo_n": 72,
+        "pre_rdo_pct": 1.99,
+        "post_rdo_n": 60,
+        "post_rdo_pct": 2.12,
+        "pre_broad_pct": 11.59,
+        "post_broad_pct": 11.97,
+        "med_enr_rdo": 102.0,
+        "med_enr_nonrdo": 42.0
+      },
+      "Monoclonal Antibody / Biologic": {
+        "n_total": 1964,
+        "pre_n": 1024,
+        "pre_exp_opt_n": 2,
+        "pre_exp_opt_pct": 0.2,
+        "post_n": 940,
+        "post_exp_opt_n": 10,
+        "post_exp_opt_pct": 1.06,
+        "pre_rdo_n": 26,
+        "pre_rdo_pct": 2.54,
+        "post_rdo_n": 24,
+        "post_rdo_pct": 2.55,
+        "pre_broad_pct": 11.13,
+        "post_broad_pct": 12.87,
+        "med_enr_rdo": 97.0,
+        "med_enr_nonrdo": 37.0
+      },
+      "Oral Small Molecule / Targeted": {
+        "n_total": 10104,
+        "pre_n": 5586,
+        "pre_exp_opt_n": 44,
+        "pre_exp_opt_pct": 0.79,
+        "post_n": 4518,
+        "post_exp_opt_n": 111,
+        "post_exp_opt_pct": 2.46,
+        "pre_rdo_n": 150,
+        "pre_rdo_pct": 2.69,
+        "post_rdo_n": 156,
+        "post_rdo_pct": 3.45,
+        "pre_broad_pct": 14.55,
+        "post_broad_pct": 20.63,
+        "med_enr_rdo": 84.0,
+        "med_enr_nonrdo": 42.0
+      }
+    },
+    "resource_tradeoff": {
+      "n_enr_eval": 29568,
+      "rdo_med_enr": 90.0,
+      "rdo_iqr_enr": [
+        48.0,
+        177.8
+      ],
+      "nonrdo_med_enr": 40.0,
+      "nonrdo_iqr_enr": [
+        21.0,
+        84.0
+      ],
+      "n_enr_actual": 13281,
+      "rdo_med_enr_actual": 69.0,
+      "nonrdo_med_enr_actual": 30.0,
+      "n_dur_eval": 30639,
+      "rdo_med_dur_mo": 34.3,
+      "nonrdo_med_dur_mo": 33.0,
+      "n_dur_actual": 12782,
+      "rdo_med_dur_mo_actual": 33.9,
+      "nonrdo_med_dur_mo_actual": 33.8
+    }
+  },
+  "validation_400_audit": {
+    "design": "train_eval_nct_disjoint_stratified_source_evidenced_ht",
+    "n_dev_ncts": 15553,
+    "n_eval_ncts": 15457,
+    "dev_eval_overlap": 0,
+    "n_audited": 400,
+    "n_randomized_arm_excerpts": 199,
+    "n_nonrand_or_nondrug_exclusions": 201,
+    "by_stratum": {
+      "NonRand_Esc": {
+        "N_h_eval": 1498,
+        "n_h": 100,
+        "ht_weight": 14.98,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 100
+      },
+      "Other_Ph12": {
+        "N_h_eval": 10700,
+        "n_h": 100,
+        "ht_weight": 107.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 100
+      },
+      "RDO_Pos": {
+        "N_h_eval": 371,
+        "n_h": 100,
+        "ht_weight": 3.71,
+        "tp": 79,
+        "fp": 21,
+        "fn": 0,
+        "tn": 0
+      },
+      "Rand_HardNeg": {
+        "N_h_eval": 2888,
+        "n_h": 100,
+        "ht_weight": 28.88,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 99
+      }
+    },
+    "unweighted_tp": 79,
+    "unweighted_fp": 21,
+    "unweighted_fn": 1,
+    "unweighted_tn": 299,
+    "fp_breakdown": {
+      "total_fp": 21,
+      "multi_arm_or_combo_without_matched_backbone_n": 15,
+      "multi_arm_or_combo_without_matched_backbone_pct": 71.4,
+      "supportive_sedation_prevention_n": 5,
+      "supportive_sedation_prevention_pct": 23.8,
+      "route_bioequivalence_n": 1,
+      "route_bioequivalence_pct": 4.8
+    },
+    "pure_matched_backbone_rdo_audit": {
+      "n_flagged_in_rdo_pos": 84,
+      "tp": 76,
+      "fp": 8,
+      "ppv_pct": 90.48,
+      "kw_shortcircuit_only_n": 10
+    },
+    "stratified_ppv_and_bias_check": {
+      "pre_2022_tp": 36,
+      "pre_2022_n": 44,
+      "pre_2022_ppv_pct": 81.8,
+      "post_2022_tp": 43,
+      "post_2022_n": 56,
+      "post_2022_ppv_pct": 76.8,
+      "industry_tp": 60,
+      "industry_n": 74,
+      "industry_ppv_pct": 81.1,
+      "academic_tp": 19,
+      "academic_n": 26,
+      "academic_ppv_pct": 73.1,
+      "bias_adjusted_pre_prev_pct": 2.03,
+      "bias_adjusted_post_prev_pct": 2.09,
+      "bias_adjusted_pre_post_shift_pp": 0.06
+    },
+    "ht_weighted_tp": 293.09,
+    "ht_weighted_fp": 77.91,
+    "ht_weighted_fn": 28.88,
+    "ht_weighted_tn": 15057.12,
+    "ht_ppv_pct": 79.0,
+    "ht_ppv_ci95": [
+      71.0,
+      87.0
+    ],
+    "ht_sensitivity_pct": 91.0302,
+    "ht_sensitivity_ci95": [
+      76.25,
+      100.0
+    ],
+    "zero_fn_pooled_200_sens_pct": 58.23,
+    "zero_fn_stratum_100_sens_pct": 42.98,
+    "ht_specificity_pct": 99.4852,
+    "ht_specificity_ci95": [
+      99.29,
+      99.68
+    ],
+    "ht_f1_pct": 84.59,
+    "ht_est_population_prevalence_pct": 2.08,
+    "unweighted_kappa": 0.8429,
+    "unweighted_ac1": 0.9155
+  },
+  "additional_deterministic_audits": {
+    "oncology_explicit_dose_opt_audit_200": {
+      "n_audited": 200,
+      "unweighted_tp": 100,
+      "unweighted_fp": 0,
+      "unweighted_fn": 1,
+      "unweighted_tn": 99,
+      "ht_weighted_tp": 219.0,
+      "ht_weighted_fp": 0.0,
+      "ht_weighted_fn": 42.0,
+      "ht_weighted_tn": 15196.0,
+      "ht_ppv_pct": 100.0,
+      "ht_ppv_ci95": [
+        100.0,
+        100.0
+      ],
+      "ht_sensitivity_pct": 83.91,
+      "ht_sensitivity_ci95": [
+        63.48,
+        100.0
+      ],
+      "ht_specificity_pct": 100.0,
+      "ht_specificity_ci95": [
+        100.0,
+        100.0
+      ],
+      "by_stratum": {
+        "Broad_Or_RDO_HardNeg": {
+          "N_h_eval": 2100,
+          "n_h": 50,
+          "ht_weight": 42.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 49
+        },
+        "ExpOpt_Pos": {
+          "N_h_eval": 219,
+          "n_h": 100,
+          "ht_weight": 2.19,
+          "tp": 100,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "Other_Onc_Neg": {
+          "N_h_eval": 13138,
+          "n_h": 50,
+          "ht_weight": 262.76,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 50
+        }
+      }
+    },
+    "nononcology_control_audit_200": {
+      "n_audited": 200,
+      "unweighted_tp": 83,
+      "unweighted_fp": 17,
+      "unweighted_fn": 5,
+      "unweighted_tn": 95,
+      "ht_weighted_tp": 681.4,
+      "ht_weighted_fp": 139.6,
+      "ht_weighted_fn": 324.1,
+      "ht_weighted_tn": 4430.9,
+      "ht_ppv_pct": 83.0,
+      "ht_ppv_ci95": [
+        75.0,
+        90.0
+      ],
+      "ht_sensitivity_pct": 67.77,
+      "ht_sensitivity_ci95": [
+        51.84,
+        91.12
+      ],
+      "ht_specificity_pct": 96.95,
+      "ht_specificity_ci95": [
+        95.63,
+        98.15
+      ],
+      "by_stratum": {
+        "Ctrl_NonRand_Neg": {
+          "N_h_eval": 1514,
+          "n_h": 50,
+          "ht_weight": 30.28,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 50
+        },
+        "Ctrl_RDO_Pos": {
+          "N_h_eval": 821,
+          "n_h": 100,
+          "ht_weight": 8.21,
+          "tp": 83,
+          "fp": 17,
+          "fn": 0,
+          "tn": 0
+        },
+        "Ctrl_Rand_HardNeg": {
+          "N_h_eval": 3241,
+          "n_h": 50,
+          "ht_weight": 64.82,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tn": 45
+        }
+      },
+      "n_eval_controls": 5576,
+      "all_control_exp_opt_pos_n": 76,
+      "all_control_exp_opt_verified_n": 76,
+      "all_control_exp_opt_ppv_pct": 100.0
+    }
+  },
+  "spl_dedup_audit": {
+    "raw_dose_reduction_total": 484,
+    "raw_dose_modification_total": 494,
+    "raw_unique_spl_union": 730,
+    "raw_anda_generic_dups": 272,
+    "raw_unlinked_repackager_dups": 308,
+    "unique_all_years_originator_nda_bla_in_raw_spl": 146
+  },
+  "layerB_nme_cohort": {
+    "total_originator_nmes": 146,
+    "malignant_only_nmes": 140,
+    "oce_benign_locally_aggressive_nmes": 6,
+    "us_marketed_nmes": 139,
+    "us_withdrawn_or_discontinued_nmes": 7,
+    "malignant_only_med_dr_pct": 24.0,
+    "marketed_only_med_dr_pct": 23.5,
+    "marketed_only_dr_reported_n": 94,
+    "nda_n": 96,
+    "bla_n": 50,
+    "pre_optimus_nmes": 83,
+    "post_optimus_nmes": 63,
+    "spl_found_n": 146,
+    "dr_reported_n": 98,
+    "dr_not_recommended_n": 21,
+    "dr_combined_only_n": 5,
+    "dr_not_quantitatively_reported_n": 22,
+    "dr_unknown_n": 27,
+    "dr_structural_zero_imputation": false,
+    "di_eval_n": 115,
+    "dc_eval_n": 124,
+    "overall_reported_med_dr_pct": 24.0,
+    "overall_reported_boot_ci95_dr": [
+      19.0,
+      26.0
+    ],
+    "overall_iqr_dr": [
+      10.0,
+      37.0
+    ],
+    "overall_med_di_pct": 48.0,
+    "overall_iqr_di": [
+      32.5,
+      65.0
+    ],
+    "overall_med_dc_pct": 10.5,
+    "overall_iqr_dc": [
+      6.5,
+      17.0
+    ],
+    "hypothetical_zero_imputed_med_dr_pct": 17.0,
+    "pre_approval_rdo_n": 46,
+    "pre_approval_rdo_pct": 31.5,
+    "pre_rdo_med_dr_pct": 25.0,
+    "mtd_med_dr_pct": 21.0,
+    "pre_rdo_vs_mtd_dr_p": 0.3022,
+    "pre_rdo_med_di_pct": 52.0,
+    "mtd_med_di_pct": 43.0,
+    "pre_rdo_vs_mtd_di_p": 0.0302,
+    "pre_rdo_med_dc_pct": 13.0,
+    "mtd_med_dc_pct": 9.0,
+    "pre_rdo_vs_mtd_dc_p": 0.1385,
+    "post_approval_dose_opt_n": 32,
+    "post_approval_dose_opt_pct": 21.9,
+    "post_dose_opt_24m_n": 20,
+    "post_dose_opt_24m_denom": 121,
+    "post_dose_opt_24m_pct": 16.5,
+    "post_dose_opt_36m_n": 22,
+    "post_dose_opt_36m_denom": 107,
+    "post_dose_opt_36m_pct": 20.6,
+    "ema_auth_24m_n": 89,
+    "ema_auth_24m_denom": 121,
+    "ema_auth_24m_pct": 73.6,
+    "ema_auth_36m_n": 86,
+    "ema_auth_36m_denom": 107,
+    "ema_auth_36m_pct": 80.4,
+    "dailymed_med_revisions": 9.0,
+    "dailymed_med_rev_per_yr": 1.88,
+    "by_modality": {
+      "Antibody-Drug Conjugate (ADC)": {
+        "n": 12,
+        "n_dr_reported": 10,
+        "n_dr_not_recommended": 0,
+        "n_dr_combined_only": 0,
+        "n_dr_unknown": 2,
+        "reported_values_sorted": [
+          2.5,
+          6.0,
+          8.0,
+          15.0,
+          26.0,
+          28.0,
+          30.0,
+          34.0,
+          36.0,
+          37.0
+        ],
+        "med_dr_pct": 27.0,
+        "boot_ci95_dr": [
+          8.0,
+          34.0
+        ],
+        "range_dr": [
+          2.5,
+          37.0
+        ],
+        "iqr_dr": [
+          9.8,
+          33.0
+        ],
+        "n_di_eval": 11,
+        "med_di_pct": 43.0,
+        "n_dc_eval": 11,
+        "med_dc_pct": 15.0,
+        "pre_rdo_n": 3,
+        "pre_rdo_pct": 25.0,
+        "post_dose_opt_n": 2,
+        "post_dose_opt_pct": 16.7,
+        "ema_auth_n": 11,
+        "ema_auth_pct": 91.7
+      },
+      "Bispecific Antibody": {
+        "n": 12,
+        "n_dr_reported": 3,
+        "n_dr_not_recommended": 5,
+        "n_dr_combined_only": 0,
+        "n_dr_unknown": 4,
+        "reported_values_sorted": [
+          5.0,
+          14.0,
+          46.0
+        ],
+        "med_dr_pct": 14.0,
+        "boot_ci95_dr": [
+          null,
+          null
+        ],
+        "range_dr": [
+          5.0,
+          46.0
+        ],
+        "iqr_dr": [
+          9.5,
+          30.0
+        ],
+        "n_di_eval": 12,
+        "med_di_pct": 39.5,
+        "n_dc_eval": 10,
+        "med_dc_pct": 6.0,
+        "pre_rdo_n": 2,
+        "pre_rdo_pct": 16.7,
+        "post_dose_opt_n": 0,
+        "post_dose_opt_pct": 0.0,
+        "ema_auth_n": 11,
+        "ema_auth_pct": 91.7
+      },
+      "Cytotoxic, Radioligand, or IV Targeted": {
+        "n": 8,
+        "n_dr_reported": 7,
+        "n_dr_not_recommended": 0,
+        "n_dr_combined_only": 0,
+        "n_dr_unknown": 1,
+        "reported_values_sorted": [
+          3.9,
+          6.0,
+          15.0,
+          21.0,
+          41.0,
+          42.0,
+          49.0
+        ],
+        "med_dr_pct": 21.0,
+        "boot_ci95_dr": [
+          6.0,
+          42.0
+        ],
+        "range_dr": [
+          3.9,
+          49.0
+        ],
+        "iqr_dr": [
+          10.5,
+          41.5
+        ],
+        "n_di_eval": 4,
+        "med_di_pct": 44.5,
+        "n_dc_eval": 7,
+        "med_dc_pct": 13.0,
+        "pre_rdo_n": 3,
+        "pre_rdo_pct": 37.5,
+        "post_dose_opt_n": 1,
+        "post_dose_opt_pct": 12.5,
+        "ema_auth_n": 6,
+        "ema_auth_pct": 75.0
+      },
+      "Immune Checkpoint Inhibitor": {
+        "n": 11,
+        "n_dr_reported": 0,
+        "n_dr_not_recommended": 11,
+        "n_dr_combined_only": 0,
+        "n_dr_unknown": 0,
+        "reported_values_sorted": [],
+        "med_dr_pct": null,
+        "boot_ci95_dr": [
+          null,
+          null
+        ],
+        "range_dr": [
+          null,
+          null
+        ],
+        "iqr_dr": [
+          null,
+          null
+        ],
+        "n_di_eval": 11,
+        "med_di_pct": 37.0,
+        "n_dc_eval": 11,
+        "med_dc_pct": 12.0,
+        "pre_rdo_n": 6,
+        "pre_rdo_pct": 54.5,
+        "post_dose_opt_n": 6,
+        "post_dose_opt_pct": 54.5,
+        "ema_auth_n": 9,
+        "ema_auth_pct": 81.8
+      },
+      "Non-ICI Monoclonal Antibody / Other Biologic": {
+        "n": 15,
+        "n_dr_reported": 1,
+        "n_dr_not_recommended": 4,
+        "n_dr_combined_only": 0,
+        "n_dr_unknown": 10,
+        "reported_values_sorted": [
+          25.0
+        ],
+        "med_dr_pct": 25.0,
+        "boot_ci95_dr": [
+          null,
+          null
+        ],
+        "range_dr": [
+          25.0,
+          25.0
+        ],
+        "iqr_dr": [
+          25.0,
+          25.0
+        ],
+        "n_di_eval": 8,
+        "med_di_pct": 45.0,
+        "n_dc_eval": 11,
+        "med_dc_pct": 12.0,
+        "pre_rdo_n": 4,
+        "pre_rdo_pct": 26.7,
+        "post_dose_opt_n": 4,
+        "post_dose_opt_pct": 26.7,
+        "ema_auth_n": 8,
+        "ema_auth_pct": 53.3
+      },
+      "Oral Small Molecule": {
+        "n": 88,
+        "n_dr_reported": 77,
+        "n_dr_not_recommended": 1,
+        "n_dr_combined_only": 5,
+        "n_dr_unknown": 10,
+        "reported_values_sorted": [
+          0.9,
+          1.9,
+          2.4,
+          3.0,
+          3.0,
+          4.0,
+          5.0,
+          5.0,
+          6.0,
+          6.0,
+          6.0,
+          7.0,
+          8.0,
+          8.0,
+          9.0,
+          9.0,
+          9.0,
+          10.0,
+          10.0,
+          10.0,
+          11.0,
+          11.0,
+          11.0,
+          12.0,
+          12.0,
+          13.0,
+          14.0,
+          14.0,
+          14.0,
+          17.0,
+          19.0,
+          19.0,
+          19.0,
+          21.0,
+          21.0,
+          21.0,
+          23.0,
+          23.0,
+          24.0,
+          24.0,
+          24.0,
+          24.0,
+          24.0,
+          25.0,
+          26.0,
+          26.0,
+          26.0,
+          28.0,
+          29.0,
+          29.0,
+          29.0,
+          29.0,
+          31.0,
+          32.0,
+          36.0,
+          36.0,
+          37.0,
+          38.0,
+          38.0,
+          39.0,
+          42.0,
+          42.0,
+          44.0,
+          44.0,
+          45.0,
+          49.0,
+          51.0,
+          52.0,
+          55.0,
+          57.0,
+          58.0,
+          60.0,
+          64.0,
+          66.0,
+          68.0,
+          69.0,
+          79.0
+        ],
+        "med_dr_pct": 24.0,
+        "boot_ci95_dr": [
+          17.0,
+          26.0
+        ],
+        "range_dr": [
+          0.9,
+          79.0
+        ],
+        "iqr_dr": [
+          10.0,
+          38.0
+        ],
+        "n_di_eval": 69,
+        "med_di_pct": 49.0,
+        "n_dc_eval": 74,
+        "med_dc_pct": 10.0,
+        "pre_rdo_n": 28,
+        "pre_rdo_pct": 31.8,
+        "post_dose_opt_n": 19,
+        "post_dose_opt_pct": 21.6,
+        "ema_auth_n": 67,
+        "ema_auth_pct": 76.1
+      }
+    },
+    "transatlantic_ema": {
+      "ema_authorised_n": 112,
+      "ema_authorised_pct": 76.7,
+      "ema_ever_authorised_n": 117,
+      "ema_ever_authorised_pct": 80.1,
+      "ema_cma_n": 25,
+      "ema_additional_monitoring_n": 69,
+      "ema_med_lag_mo": 8.77,
+      "ema_iqr_lag_mo": [
+        3.95,
+        16.16
+      ],
+      "ema_ever_med_lag_mo": 8.57,
+      "ema_smpc_pdf_parsed_n": 112,
+      "dose_pair_evaluable_n": 112,
+      "fda_ema_dose_concordant_n": 112,
+      "fda_ema_dose_concordant_pct": 100.0,
+      "fda_ema_exact_zero_nuance_n": 96,
+      "fda_ema_exact_zero_nuance_pct": 85.7,
+      "fda_ema_secondary_nuance_n": 16,
+      "fda_ema_secondary_nuance_pct": 14.3
+    }
+  },
+  "multiverse_twfe_specs": [
+    {
+      "spec": "01. Primary Explicit Dose Optimization vs Disjoint Comparator (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.63,
+      "post_pct": 2.06,
+      "abs_change_pp": 1.43,
+      "did_or_diff_pp": 1.55,
+      "p_value": 1e-06
+    },
+    {
+      "spec": "02. Explicit Optimization Excl. 'Project Optimus' Trademark Term (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.63,
+      "post_pct": 2.05,
+      "abs_change_pp": 1.42,
+      "did_or_diff_pp": 1.54,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "03. Explicit Optimization Excl. 'Project Optimus' & 'RP2D' (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.62,
+      "post_pct": 2.04,
+      "abs_change_pp": 1.42,
+      "did_or_diff_pp": 1.55,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "04. Broad Dose-Optimization / Expansion Endpoint (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 12.82,
+      "post_pct": 16.87,
+      "abs_change_pp": 4.04,
+      "did_or_diff_pp": 5.82,
+      "p_value": 0.0
+    },
+    {
+      "spec": "05. Primary Strict Matched-Backbone RDO (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 2.26,
+      "post_pct": 2.47,
+      "abs_change_pp": 0.21,
+      "did_or_diff_pp": 1.88,
+      "p_value": 0.015313
+    },
+    {
+      "spec": "06. Pure Matched-Backbone RDO (No Keyword Short-Circuit, Antineoplastic Only)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 2.15,
+      "post_pct": 2.01,
+      "abs_change_pp": -0.14,
+      "did_or_diff_pp": 1.22,
+      "p_value": 0.093087
+    },
+    {
+      "spec": "07. Explicit Randomized Dose-Optimization (Opt + Randomized; TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.14,
+      "post_pct": 0.66,
+      "abs_change_pp": 0.52,
+      "did_or_diff_pp": 0.5,
+      "p_value": 0.004982
+    },
+    {
+      "spec": "08. All Interventional Oncology Phase I/II (Incl. Non-Drug/Device)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 32424,
+      "pre_pct": 0.61,
+      "post_pct": 1.98,
+      "abs_change_pp": 1.37,
+      "did_or_diff_pp": 1.49,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "09. Strict Phase I & Phase I/II Only (Excl. Standalone Phase II)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 14621,
+      "pre_pct": 1.1,
+      "post_pct": 3.77,
+      "abs_change_pp": 2.66,
+      "did_or_diff_pp": 2.77,
+      "p_value": 4e-06
+    },
+    {
+      "spec": "10. Pure Phase I Only (First-in-Human / Early Escalation)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 9264,
+      "pre_pct": 1.09,
+      "post_pct": 3.21,
+      "abs_change_pp": 2.13,
+      "did_or_diff_pp": 2.25,
+      "p_value": 8.4e-05
+    },
+    {
+      "spec": "11. Combined Phase I/II Only",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 5357,
+      "pre_pct": 1.13,
+      "post_pct": 4.65,
+      "abs_change_pp": 3.52,
+      "did_or_diff_pp": 3.58,
+      "p_value": 0.000248
+    },
+    {
+      "spec": "12. Standalone Phase II Only",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 16389,
+      "pre_pct": 0.2,
+      "post_pct": 0.58,
+      "abs_change_pp": 0.38,
+      "did_or_diff_pp": 0.46,
+      "p_value": 0.125742
+    },
+    {
+      "spec": "13. Industry-Sponsored Trials Only",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 10866,
+      "pre_pct": 1.36,
+      "post_pct": 5.17,
+      "abs_change_pp": 3.81,
+      "did_or_diff_pp": 4.3,
+      "p_value": 0.0
+    },
+    {
+      "spec": "14. Academic / IIT-Sponsored Trials Only",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 20144,
+      "pre_pct": 0.24,
+      "post_pct": 0.36,
+      "abs_change_pp": 0.11,
+      "did_or_diff_pp": -0.01,
+      "p_value": 0.939778
+    },
+    {
+      "spec": "15. US-Participating Trials Only (FDA IND Jurisdiction)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 13410,
+      "pre_pct": 0.95,
+      "post_pct": 4.07,
+      "abs_change_pp": 3.12,
+      "did_or_diff_pp": 3.09,
+      "p_value": 4e-06
+    },
+    {
+      "spec": "16. Confirmed Ex-US Trials Only (Excl. 2,277 Unspecified Location)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 15323,
+      "pre_pct": 0.31,
+      "post_pct": 0.98,
+      "abs_change_pp": 0.67,
+      "did_or_diff_pp": 0.63,
+      "p_value": 0.005628
+    },
+    {
+      "spec": "17. Europe-Only Ex-US Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 3306,
+      "pre_pct": 0.18,
+      "post_pct": 0.27,
+      "abs_change_pp": 0.09,
+      "did_or_diff_pp": 0.09,
+      "p_value": 0.694035
+    },
+    {
+      "spec": "18. Asia-Pacific-Only Ex-US Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 10896,
+      "pre_pct": 0.38,
+      "post_pct": 1.07,
+      "abs_change_pp": 0.69,
+      "did_or_diff_pp": 0.69,
+      "p_value": 3.3e-05
+    },
+    {
+      "spec": "19. Oral Small Molecule / Targeted Therapy Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 10104,
+      "pre_pct": 0.79,
+      "post_pct": 2.46,
+      "abs_change_pp": 1.67,
+      "did_or_diff_pp": 1.67,
+      "p_value": 0.0
+    },
+    {
+      "spec": "20. Antibody-Drug Conjugate (ADC) Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 1092,
+      "pre_pct": 1.9,
+      "post_pct": 3.32,
+      "abs_change_pp": 1.42,
+      "did_or_diff_pp": 1.42,
+      "p_value": 0.247224
+    },
+    {
+      "spec": "21. Bispecific Antibody Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 814,
+      "pre_pct": 2.09,
+      "post_pct": 2.25,
+      "abs_change_pp": 0.15,
+      "did_or_diff_pp": 0.15,
+      "p_value": 1.0
+    },
+    {
+      "spec": "22. Immune Checkpoint Inhibitor Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 6447,
+      "pre_pct": 0.58,
+      "post_pct": 1.84,
+      "abs_change_pp": 1.26,
+      "did_or_diff_pp": 1.26,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "23. Excluding Post-2022 Trials First Posted Before 2022",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 30093,
+      "pre_pct": 0.63,
+      "post_pct": 2.13,
+      "abs_change_pp": 1.5,
+      "did_or_diff_pp": 1.65,
+      "p_value": 0.0
+    },
+    {
+      "spec": "24. Excluding COVID-19 Disruption Years (2020\u20132021)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 25623,
+      "pre_pct": 0.56,
+      "post_pct": 2.06,
+      "abs_change_pp": 1.5,
+      "did_or_diff_pp": 1.66,
+      "p_value": 5e-06
+    },
+    {
+      "spec": "25. Excluding Incomplete 2026 Q4 (Through Dec 14, 2026)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 30161,
+      "pre_pct": 0.63,
+      "post_pct": 1.98,
+      "abs_change_pp": 1.34,
+      "did_or_diff_pp": 1.46,
+      "p_value": 4e-06
+    },
+    {
+      "spec": "26. Excluding All of 2026 (2015\u20132025 Complete Years)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 27733,
+      "pre_pct": 0.63,
+      "post_pct": 1.85,
+      "abs_change_pp": 1.22,
+      "did_or_diff_pp": 1.26,
+      "p_value": 9.1e-05
+    },
+    {
+      "spec": "27. Alternative Policy Cutpoint: Jan 2023 Draft Guidance",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.69,
+      "post_pct": 2.31,
+      "abs_change_pp": 1.62,
+      "did_or_diff_pp": 1.68,
+      "p_value": 0.0
+    },
+    {
+      "spec": "28. Alternative Policy Cutpoint: Aug 2024 Final Guidance",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.87,
+      "post_pct": 2.72,
+      "abs_change_pp": 1.85,
+      "did_or_diff_pp": 2.04,
+      "p_value": 0.0
+    },
+    {
+      "spec": "29. Overlap-Weighted (ATO) TWFE DiD \u2014 Explicit Optimization",
+      "model_type": "Overlap-weighted TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.63,
+      "post_pct": 2.06,
+      "abs_change_pp": 1.43,
+      "did_or_diff_pp": 1.92,
+      "p_value": 0.0
+    },
+    {
+      "spec": "30. Entropy-Balanced TWFE DiD \u2014 Explicit Optimization",
+      "model_type": "Entropy-balanced TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.63,
+      "post_pct": 2.06,
+      "abs_change_pp": 1.43,
+      "did_or_diff_pp": 1.41,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "31. Model-Assisted Escalation Adoption (BOIN/CRM/BLRM; TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.54,
+      "post_pct": 0.79,
+      "abs_change_pp": 0.25,
+      "did_or_diff_pp": 0.33,
+      "p_value": 0.045866
+    },
+    {
+      "spec": "32. Traditional 3+3 / MTD Design Trajectory (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 10.58,
+      "post_pct": 8.97,
+      "abs_change_pp": -1.62,
+      "did_or_diff_pp": -1.03,
+      "p_value": 0.048529
+    }
+  ],
+  "multiverse_24_specs": [
+    {
+      "spec": "01. Primary Explicit Dose Optimization vs Disjoint Comparator (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.63,
+      "post_pct": 2.06,
+      "abs_change_pp": 1.43,
+      "did_or_diff_pp": 1.55,
+      "p_value": 1e-06
+    },
+    {
+      "spec": "02. Explicit Optimization Excl. 'Project Optimus' Trademark Term (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.63,
+      "post_pct": 2.05,
+      "abs_change_pp": 1.42,
+      "did_or_diff_pp": 1.54,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "03. Explicit Optimization Excl. 'Project Optimus' & 'RP2D' (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.62,
+      "post_pct": 2.04,
+      "abs_change_pp": 1.42,
+      "did_or_diff_pp": 1.55,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "04. Broad Dose-Optimization / Expansion Endpoint (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 12.82,
+      "post_pct": 16.87,
+      "abs_change_pp": 4.04,
+      "did_or_diff_pp": 5.82,
+      "p_value": 0.0
+    },
+    {
+      "spec": "05. Primary Strict Matched-Backbone RDO (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 2.26,
+      "post_pct": 2.47,
+      "abs_change_pp": 0.21,
+      "did_or_diff_pp": 1.88,
+      "p_value": 0.015313
+    },
+    {
+      "spec": "06. Pure Matched-Backbone RDO (No Keyword Short-Circuit, Antineoplastic Only)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 2.15,
+      "post_pct": 2.01,
+      "abs_change_pp": -0.14,
+      "did_or_diff_pp": 1.22,
+      "p_value": 0.093087
+    },
+    {
+      "spec": "07. Explicit Randomized Dose-Optimization (Opt + Randomized; TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.14,
+      "post_pct": 0.66,
+      "abs_change_pp": 0.52,
+      "did_or_diff_pp": 0.5,
+      "p_value": 0.004982
+    },
+    {
+      "spec": "08. All Interventional Oncology Phase I/II (Incl. Non-Drug/Device)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 32424,
+      "pre_pct": 0.61,
+      "post_pct": 1.98,
+      "abs_change_pp": 1.37,
+      "did_or_diff_pp": 1.49,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "09. Strict Phase I & Phase I/II Only (Excl. Standalone Phase II)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 14621,
+      "pre_pct": 1.1,
+      "post_pct": 3.77,
+      "abs_change_pp": 2.66,
+      "did_or_diff_pp": 2.77,
+      "p_value": 4e-06
+    },
+    {
+      "spec": "10. Pure Phase I Only (First-in-Human / Early Escalation)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 9264,
+      "pre_pct": 1.09,
+      "post_pct": 3.21,
+      "abs_change_pp": 2.13,
+      "did_or_diff_pp": 2.25,
+      "p_value": 8.4e-05
+    },
+    {
+      "spec": "11. Combined Phase I/II Only",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 5357,
+      "pre_pct": 1.13,
+      "post_pct": 4.65,
+      "abs_change_pp": 3.52,
+      "did_or_diff_pp": 3.58,
+      "p_value": 0.000248
+    },
+    {
+      "spec": "12. Standalone Phase II Only",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 16389,
+      "pre_pct": 0.2,
+      "post_pct": 0.58,
+      "abs_change_pp": 0.38,
+      "did_or_diff_pp": 0.46,
+      "p_value": 0.125742
+    },
+    {
+      "spec": "13. Industry-Sponsored Trials Only",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 10866,
+      "pre_pct": 1.36,
+      "post_pct": 5.17,
+      "abs_change_pp": 3.81,
+      "did_or_diff_pp": 4.3,
+      "p_value": 0.0
+    },
+    {
+      "spec": "14. Academic / IIT-Sponsored Trials Only",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 20144,
+      "pre_pct": 0.24,
+      "post_pct": 0.36,
+      "abs_change_pp": 0.11,
+      "did_or_diff_pp": -0.01,
+      "p_value": 0.939778
+    },
+    {
+      "spec": "15. US-Participating Trials Only (FDA IND Jurisdiction)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 13410,
+      "pre_pct": 0.95,
+      "post_pct": 4.07,
+      "abs_change_pp": 3.12,
+      "did_or_diff_pp": 3.09,
+      "p_value": 4e-06
+    },
+    {
+      "spec": "16. Confirmed Ex-US Trials Only (Excl. 2,277 Unspecified Location)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 15323,
+      "pre_pct": 0.31,
+      "post_pct": 0.98,
+      "abs_change_pp": 0.67,
+      "did_or_diff_pp": 0.63,
+      "p_value": 0.005628
+    },
+    {
+      "spec": "17. Europe-Only Ex-US Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 3306,
+      "pre_pct": 0.18,
+      "post_pct": 0.27,
+      "abs_change_pp": 0.09,
+      "did_or_diff_pp": 0.09,
+      "p_value": 0.694035
+    },
+    {
+      "spec": "18. Asia-Pacific-Only Ex-US Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 10896,
+      "pre_pct": 0.38,
+      "post_pct": 1.07,
+      "abs_change_pp": 0.69,
+      "did_or_diff_pp": 0.69,
+      "p_value": 3.3e-05
+    },
+    {
+      "spec": "19. Oral Small Molecule / Targeted Therapy Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 10104,
+      "pre_pct": 0.79,
+      "post_pct": 2.46,
+      "abs_change_pp": 1.67,
+      "did_or_diff_pp": 1.67,
+      "p_value": 0.0
+    },
+    {
+      "spec": "20. Antibody-Drug Conjugate (ADC) Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 1092,
+      "pre_pct": 1.9,
+      "post_pct": 3.32,
+      "abs_change_pp": 1.42,
+      "did_or_diff_pp": 1.42,
+      "p_value": 0.247224
+    },
+    {
+      "spec": "21. Bispecific Antibody Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 814,
+      "pre_pct": 2.09,
+      "post_pct": 2.25,
+      "abs_change_pp": 0.15,
+      "did_or_diff_pp": 0.15,
+      "p_value": 1.0
+    },
+    {
+      "spec": "22. Immune Checkpoint Inhibitor Trials",
+      "model_type": "Within-oncology pre-post shift (Fisher exact)",
+      "n_trials": 6447,
+      "pre_pct": 0.58,
+      "post_pct": 1.84,
+      "abs_change_pp": 1.26,
+      "did_or_diff_pp": 1.26,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "23. Excluding Post-2022 Trials First Posted Before 2022",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 30093,
+      "pre_pct": 0.63,
+      "post_pct": 2.13,
+      "abs_change_pp": 1.5,
+      "did_or_diff_pp": 1.65,
+      "p_value": 0.0
+    },
+    {
+      "spec": "24. Excluding COVID-19 Disruption Years (2020\u20132021)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 25623,
+      "pre_pct": 0.56,
+      "post_pct": 2.06,
+      "abs_change_pp": 1.5,
+      "did_or_diff_pp": 1.66,
+      "p_value": 5e-06
+    },
+    {
+      "spec": "25. Excluding Incomplete 2026 Q4 (Through Dec 14, 2026)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 30161,
+      "pre_pct": 0.63,
+      "post_pct": 1.98,
+      "abs_change_pp": 1.34,
+      "did_or_diff_pp": 1.46,
+      "p_value": 4e-06
+    },
+    {
+      "spec": "26. Excluding All of 2026 (2015\u20132025 Complete Years)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 27733,
+      "pre_pct": 0.63,
+      "post_pct": 1.85,
+      "abs_change_pp": 1.22,
+      "did_or_diff_pp": 1.26,
+      "p_value": 9.1e-05
+    },
+    {
+      "spec": "27. Alternative Policy Cutpoint: Jan 2023 Draft Guidance",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.69,
+      "post_pct": 2.31,
+      "abs_change_pp": 1.62,
+      "did_or_diff_pp": 1.68,
+      "p_value": 0.0
+    },
+    {
+      "spec": "28. Alternative Policy Cutpoint: Aug 2024 Final Guidance",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.87,
+      "post_pct": 2.72,
+      "abs_change_pp": 1.85,
+      "did_or_diff_pp": 2.04,
+      "p_value": 0.0
+    },
+    {
+      "spec": "29. Overlap-Weighted (ATO) TWFE DiD \u2014 Explicit Optimization",
+      "model_type": "Overlap-weighted TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.63,
+      "post_pct": 2.06,
+      "abs_change_pp": 1.43,
+      "did_or_diff_pp": 1.92,
+      "p_value": 0.0
+    },
+    {
+      "spec": "30. Entropy-Balanced TWFE DiD \u2014 Explicit Optimization",
+      "model_type": "Entropy-balanced TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.63,
+      "post_pct": 2.06,
+      "abs_change_pp": 1.43,
+      "did_or_diff_pp": 1.41,
+      "p_value": 2e-06
+    },
+    {
+      "spec": "31. Model-Assisted Escalation Adoption (BOIN/CRM/BLRM; TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 0.54,
+      "post_pct": 0.79,
+      "abs_change_pp": 0.25,
+      "did_or_diff_pp": 0.33,
+      "p_value": 0.045866
+    },
+    {
+      "spec": "32. Traditional 3+3 / MTD Design Trajectory (TWFE DiD)",
+      "model_type": "TWFE DiD (quarter FE, quarter-clustered SE)",
+      "n_trials": 31010,
+      "pre_pct": 10.58,
+      "post_pct": 8.97,
+      "abs_change_pp": -1.62,
+      "did_or_diff_pp": -1.03,
+      "p_value": 0.048529
+    }
+  ],
+  "r_4_5_3_cross_verification": {
+    "r_version": "R version 4.5.3 (2026-03-11)",
+    "fixest_version": "0.14.2",
+    "its_oncology_explicit_opt": {
+      "baseline_slope_pp": 0.0144,
+      "baseline_p": 0.0639,
+      "level_shift_pp": -0.0624,
+      "level_se": 0.1836,
+      "level_p": 0.7357,
+      "slope_change_pp": 0.1059,
+      "slope_se": 0.0187,
+      "slope_p": 1e-06
+    },
+    "its_oncology_broad": {
+      "baseline_slope_pp": 0.1622,
+      "baseline_p": 0.0008,
+      "level_shift_pp": 3.0313,
+      "level_se": 0.8287,
+      "level_p": 0.0007,
+      "slope_change_pp": -0.2537,
+      "slope_se": 0.0546,
+      "slope_p": 0
+    },
+    "its_oncology_strict_rdo": {
+      "baseline_slope_pp": -0.0192,
+      "baseline_p": 0.0669,
+      "level_shift_pp": -0.2539,
+      "level_se": 0.217,
+      "level_p": 0.2484,
+      "slope_change_pp": 0.0847,
+      "slope_se": 0.0212,
+      "slope_p": 0.0002
+    },
+    "its_oncology_trad_3p3": {
+      "baseline_slope_pp": -0.0672,
+      "baseline_p": 0.0558,
+      "level_shift_pp": 1.5964,
+      "level_se": 0.7105,
+      "level_p": 0.0297,
+      "slope_change_pp": -0.1525,
+      "slope_se": 0.0686,
+      "slope_p": 0.0315
+    },
+    "fixest_feols_did": {
+      "explicit_dose_opt": {
+        "n": 41971,
+        "feols_did_pp": 1.5512,
+        "feols_se_cluster_qtr_pp": 0.28,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          0.988,
+          2.114
+        ],
+        "feols_p_cluster_qtr": 1e-06,
+        "feols_se_hc1_pp": 0.2131,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 0.3671,
+        "dk_lag2_ci95": [
+          0.813,
+          2.29
+        ],
+        "dk_lag2_p": 0.0001,
+        "dk_lag4_se_pp": 0.426,
+        "dk_lag4_ci95": [
+          0.694,
+          2.408
+        ],
+        "dk_lag4_p": 0.0007,
+        "halfyear_cluster_se_pp": 0.3505,
+        "halfyear_cluster_ci95": [
+          0.826,
+          2.276
+        ],
+        "halfyear_cluster_p": 0.0002,
+        "twfe_feglm_or": 3.5377,
+        "twfe_feglm_ci95": [
+          2.011,
+          6.225
+        ],
+        "twfe_feglm_p": 0
+      },
+      "explicit_dose_opt_no_tm": {
+        "n": 41971,
+        "feols_did_pp": 1.5433,
+        "feols_se_cluster_qtr_pp": 0.2811,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          0.978,
+          2.109
+        ],
+        "feols_p_cluster_qtr": 2e-06,
+        "feols_se_hc1_pp": 0.213,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 0.3671,
+        "dk_lag2_ci95": [
+          0.805,
+          2.282
+        ],
+        "dk_lag2_p": 0.0001,
+        "dk_lag4_se_pp": 0.4247,
+        "dk_lag4_ci95": [
+          0.689,
+          2.398
+        ],
+        "dk_lag4_p": 0.0007,
+        "halfyear_cluster_se_pp": 0.3519,
+        "halfyear_cluster_ci95": [
+          0.815,
+          2.271
+        ],
+        "halfyear_cluster_p": 0.0002,
+        "twfe_feglm_or": 3.5247,
+        "twfe_feglm_ci95": [
+          2.003,
+          6.204
+        ],
+        "twfe_feglm_p": 0
+      },
+      "explicit_dose_opt_strict_neutral": {
+        "n": 41971,
+        "feols_did_pp": 1.5482,
+        "feols_se_cluster_qtr_pp": 0.2833,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          0.978,
+          2.118
+        ],
+        "feols_p_cluster_qtr": 2e-06,
+        "feols_se_hc1_pp": 0.2128,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 0.37,
+        "dk_lag2_ci95": [
+          0.804,
+          2.293
+        ],
+        "dk_lag2_p": 0.0001,
+        "dk_lag4_se_pp": 0.4281,
+        "dk_lag4_ci95": [
+          0.687,
+          2.409
+        ],
+        "dk_lag4_p": 0.0007,
+        "halfyear_cluster_se_pp": 0.3557,
+        "halfyear_cluster_ci95": [
+          0.812,
+          2.284
+        ],
+        "halfyear_cluster_p": 0.0002,
+        "twfe_feglm_or": 3.5841,
+        "twfe_feglm_ci95": [
+          2.018,
+          6.364
+        ],
+        "twfe_feglm_p": 0
+      },
+      "strict_rdo": {
+        "n": 41971,
+        "feols_did_pp": 1.8835,
+        "feols_se_cluster_qtr_pp": 0.7484,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          0.378,
+          3.389
+        ],
+        "feols_p_cluster_qtr": 0.0153,
+        "feols_se_hc1_pp": 0.6822,
+        "feols_p_hc1": 0.0058,
+        "dk_lag2_se_pp": 0.9324,
+        "dk_lag2_ci95": [
+          0.008,
+          3.759
+        ],
+        "dk_lag2_p": 0.0491,
+        "dk_lag4_se_pp": 1.0452,
+        "dk_lag4_ci95": [
+          -0.219,
+          3.986
+        ],
+        "dk_lag4_p": 0.078,
+        "halfyear_cluster_se_pp": 0.9101,
+        "halfyear_cluster_ci95": [
+          0.001,
+          3.766
+        ],
+        "halfyear_cluster_p": 0.0499,
+        "twfe_feglm_or": 1.3079,
+        "twfe_feglm_ci95": [
+          1.049,
+          1.631
+        ],
+        "twfe_feglm_p": 0.0173
+      },
+      "pure_matched_backbone_rdo": {
+        "n": 41971,
+        "feols_did_pp": 1.2244,
+        "feols_se_cluster_qtr_pp": 0.7143,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          -0.213,
+          2.661
+        ],
+        "feols_p_cluster_qtr": 0.0931,
+        "feols_se_hc1_pp": 0.6723,
+        "feols_p_hc1": 0.0686,
+        "dk_lag2_se_pp": 0.8381,
+        "dk_lag2_ci95": [
+          -0.462,
+          2.911
+        ],
+        "dk_lag2_p": 0.1507,
+        "dk_lag4_se_pp": 0.9311,
+        "dk_lag4_ci95": [
+          -0.649,
+          3.098
+        ],
+        "dk_lag4_p": 0.1949,
+        "halfyear_cluster_se_pp": 0.8457,
+        "halfyear_cluster_ci95": [
+          -0.525,
+          2.974
+        ],
+        "halfyear_cluster_p": 0.1612,
+        "twfe_feglm_or": 1.0764,
+        "twfe_feglm_ci95": [
+          0.875,
+          1.325
+        ],
+        "twfe_feglm_p": 0.4867
+      },
+      "broad_opt": {
+        "n": 41971,
+        "feols_did_pp": 5.816,
+        "feols_se_cluster_qtr_pp": 0.822,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          4.162,
+          7.47
+        ],
+        "feols_p_cluster_qtr": 0,
+        "feols_se_hc1_pp": 0.8039,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 1.0032,
+        "dk_lag2_ci95": [
+          3.798,
+          7.834
+        ],
+        "dk_lag2_p": 1e-06,
+        "dk_lag4_se_pp": 1.1582,
+        "dk_lag4_ci95": [
+          3.486,
+          8.146
+        ],
+        "dk_lag4_p": 8e-06,
+        "halfyear_cluster_se_pp": 0.9638,
+        "halfyear_cluster_ci95": [
+          3.822,
+          7.81
+        ],
+        "halfyear_cluster_p": 4e-06,
+        "twfe_feglm_or": 1.6715,
+        "twfe_feglm_ci95": [
+          1.451,
+          1.926
+        ],
+        "twfe_feglm_p": 0
+      }
+    },
+    "econometric_sensitivities": {
+      "excl_2026Q4_explicit_opt": {
+        "n": 40787,
+        "feols_did_pp": 1.4621,
+        "feols_se_cluster_qtr_pp": 0.2787,
+        "feols_df_cluster_qtr": 46,
+        "feols_ci95_cluster_qtr": [
+          0.901,
+          2.023
+        ],
+        "feols_p_cluster_qtr": 4e-06,
+        "feols_se_hc1_pp": 0.2155,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 0.366,
+        "dk_lag2_ci95": [
+          0.725,
+          2.199
+        ],
+        "dk_lag2_p": 0.0002,
+        "dk_lag4_se_pp": 0.4187,
+        "dk_lag4_ci95": [
+          0.619,
+          2.305
+        ],
+        "dk_lag4_p": 0.0011,
+        "halfyear_cluster_se_pp": 0.35,
+        "halfyear_cluster_ci95": [
+          0.738,
+          2.186
+        ],
+        "halfyear_cluster_p": 0.0004,
+        "twfe_feglm_or": 3.3788,
+        "twfe_feglm_ci95": [
+          1.904,
+          5.996
+        ],
+        "twfe_feglm_p": 0
+      },
+      "excl_2026Q4_strict_rdo": {
+        "n": 40787,
+        "feols_did_pp": 1.7355,
+        "feols_se_cluster_qtr_pp": 0.7735,
+        "feols_df_cluster_qtr": 46,
+        "feols_ci95_cluster_qtr": [
+          0.178,
+          3.293
+        ],
+        "feols_p_cluster_qtr": 0.0297,
+        "feols_se_hc1_pp": 0.6947,
+        "feols_p_hc1": 0.0125,
+        "dk_lag2_se_pp": 0.9526,
+        "dk_lag2_ci95": [
+          -0.182,
+          3.653
+        ],
+        "dk_lag2_p": 0.075,
+        "dk_lag4_se_pp": 1.057,
+        "dk_lag4_ci95": [
+          -0.392,
+          3.863
+        ],
+        "dk_lag4_p": 0.1074,
+        "halfyear_cluster_se_pp": 0.9356,
+        "halfyear_cluster_ci95": [
+          -0.2,
+          3.671
+        ],
+        "halfyear_cluster_p": 0.0765,
+        "twfe_feglm_or": 1.2598,
+        "twfe_feglm_ci95": [
+          1.008,
+          1.575
+        ],
+        "twfe_feglm_p": 0.0425
+      },
+      "excl_2026_explicit_opt": {
+        "n": 37449,
+        "feols_did_pp": 1.2615,
+        "feols_se_cluster_qtr_pp": 0.2921,
+        "feols_df_cluster_qtr": 43,
+        "feols_ci95_cluster_qtr": [
+          0.672,
+          1.85
+        ],
+        "feols_p_cluster_qtr": 0.0001,
+        "feols_se_hc1_pp": 0.2306,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 0.3551,
+        "dk_lag2_ci95": [
+          0.545,
+          1.978
+        ],
+        "dk_lag2_p": 0.0009,
+        "dk_lag4_se_pp": 0.3977,
+        "dk_lag4_ci95": [
+          0.459,
+          2.064
+        ],
+        "dk_lag4_p": 0.0028,
+        "halfyear_cluster_se_pp": 0.3691,
+        "halfyear_cluster_ci95": [
+          0.494,
+          2.029
+        ],
+        "halfyear_cluster_p": 0.0026,
+        "twfe_feglm_or": 2.9376,
+        "twfe_feglm_ci95": [
+          1.642,
+          5.255
+        ],
+        "twfe_feglm_p": 0.0003
+      },
+      "excl_2026_strict_rdo": {
+        "n": 37449,
+        "feols_did_pp": 0.9976,
+        "feols_se_cluster_qtr_pp": 0.7463,
+        "feols_df_cluster_qtr": 43,
+        "feols_ci95_cluster_qtr": [
+          -0.507,
+          2.503
+        ],
+        "feols_p_cluster_qtr": 0.1883,
+        "feols_se_hc1_pp": 0.7428,
+        "feols_p_hc1": 0.1793,
+        "dk_lag2_se_pp": 0.8999,
+        "dk_lag2_ci95": [
+          -0.817,
+          2.812
+        ],
+        "dk_lag2_p": 0.2738,
+        "dk_lag4_se_pp": 1.0119,
+        "dk_lag4_ci95": [
+          -1.043,
+          3.038
+        ],
+        "dk_lag4_p": 0.3297,
+        "halfyear_cluster_se_pp": 0.9104,
+        "halfyear_cluster_ci95": [
+          -0.896,
+          2.891
+        ],
+        "halfyear_cluster_p": 0.2855,
+        "twfe_feglm_or": 1.1426,
+        "twfe_feglm_ci95": [
+          0.925,
+          1.412
+        ],
+        "twfe_feglm_p": 0.2172
+      },
+      "cutpoint_jan2023_draft_explicit_opt": {
+        "n": 41971,
+        "feols_did_pp": 1.6807,
+        "feols_se_cluster_qtr_pp": 0.2866,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          1.104,
+          2.257
+        ],
+        "feols_p_cluster_qtr": 0,
+        "feols_se_hc1_pp": 0.2314,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 0.3516,
+        "dk_lag2_ci95": [
+          0.973,
+          2.388
+        ],
+        "dk_lag2_p": 0,
+        "dk_lag4_se_pp": 0.3934,
+        "dk_lag4_ci95": [
+          0.889,
+          2.472
+        ],
+        "dk_lag4_p": 0.0001,
+        "halfyear_cluster_se_pp": 0.3514,
+        "halfyear_cluster_ci95": [
+          0.954,
+          2.408
+        ],
+        "halfyear_cluster_p": 0.0001,
+        "twfe_feglm_or": 3.2792,
+        "twfe_feglm_ci95": [
+          1.831,
+          5.872
+        ],
+        "twfe_feglm_p": 0.0001
+      },
+      "cutpoint_jan2023_draft_strict_rdo": {
+        "n": 41971,
+        "feols_did_pp": 2.9521,
+        "feols_se_cluster_qtr_pp": 0.6873,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          1.569,
+          4.335
+        ],
+        "feols_p_cluster_qtr": 0.0001,
+        "feols_se_hc1_pp": 0.666,
+        "feols_p_hc1": 9e-06,
+        "dk_lag2_se_pp": 0.7102,
+        "dk_lag2_ci95": [
+          1.523,
+          4.381
+        ],
+        "dk_lag2_p": 0.0001,
+        "dk_lag4_se_pp": 0.7411,
+        "dk_lag4_ci95": [
+          1.461,
+          4.443
+        ],
+        "dk_lag4_p": 0.0002,
+        "halfyear_cluster_se_pp": 0.801,
+        "halfyear_cluster_ci95": [
+          1.295,
+          4.609
+        ],
+        "halfyear_cluster_p": 0.0012,
+        "twfe_feglm_or": 1.5587,
+        "twfe_feglm_ci95": [
+          1.268,
+          1.916
+        ],
+        "twfe_feglm_p": 0
+      },
+      "cutpoint_aug2024_final_explicit_opt": {
+        "n": 41971,
+        "feols_did_pp": 2.0427,
+        "feols_se_cluster_qtr_pp": 0.2512,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          1.537,
+          2.548
+        ],
+        "feols_p_cluster_qtr": 0,
+        "feols_se_hc1_pp": 0.2814,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 0.2435,
+        "dk_lag2_ci95": [
+          1.553,
+          2.533
+        ],
+        "dk_lag2_p": 0,
+        "dk_lag4_se_pp": 0.219,
+        "dk_lag4_ci95": [
+          1.602,
+          2.483
+        ],
+        "dk_lag4_p": 0,
+        "halfyear_cluster_se_pp": 0.2952,
+        "halfyear_cluster_ci95": [
+          1.432,
+          2.653
+        ],
+        "halfyear_cluster_p": 0,
+        "twfe_feglm_or": 3.4028,
+        "twfe_feglm_ci95": [
+          2.228,
+          5.197
+        ],
+        "twfe_feglm_p": 0
+      },
+      "cutpoint_aug2024_final_strict_rdo": {
+        "n": 41971,
+        "feols_did_pp": 3.0961,
+        "feols_se_cluster_qtr_pp": 0.7985,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          1.49,
+          4.702
+        ],
+        "feols_p_cluster_qtr": 0.0003,
+        "feols_se_hc1_pp": 0.702,
+        "feols_p_hc1": 1e-05,
+        "dk_lag2_se_pp": 0.9063,
+        "dk_lag2_ci95": [
+          1.273,
+          4.919
+        ],
+        "dk_lag2_p": 0.0013,
+        "dk_lag4_se_pp": 0.9102,
+        "dk_lag4_ci95": [
+          1.265,
+          4.927
+        ],
+        "dk_lag4_p": 0.0014,
+        "halfyear_cluster_se_pp": 0.9685,
+        "halfyear_cluster_ci95": [
+          1.093,
+          5.1
+        ],
+        "halfyear_cluster_p": 0.004,
+        "twfe_feglm_or": 1.6992,
+        "twfe_feglm_ci95": [
+          1.355,
+          2.131
+        ],
+        "twfe_feglm_p": 4e-06
+      },
+      "confirmed_ex_us_explicit_opt": {
+        "n": 20871,
+        "feols_did_pp": 0.6282,
+        "feols_se_cluster_qtr_pp": 0.2165,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          0.193,
+          1.064
+        ],
+        "feols_p_cluster_qtr": 0.0056,
+        "feols_se_hc1_pp": 0.235,
+        "feols_p_hc1": 0.0075,
+        "dk_lag2_se_pp": 0.2276,
+        "dk_lag2_ci95": [
+          0.17,
+          1.086
+        ],
+        "dk_lag2_p": 0.0082,
+        "dk_lag4_se_pp": 0.2206,
+        "dk_lag4_ci95": [
+          0.184,
+          1.072
+        ],
+        "dk_lag4_p": 0.0065,
+        "halfyear_cluster_se_pp": 0.2158,
+        "halfyear_cluster_ci95": [
+          0.182,
+          1.075
+        ],
+        "halfyear_cluster_p": 0.0079,
+        "twfe_feglm_or": 2.8419,
+        "twfe_feglm_ci95": [
+          1.274,
+          6.34
+        ],
+        "twfe_feglm_p": 0.0107
+      },
+      "overlap_weighted_ato_explicit_opt": {
+        "n": 41971,
+        "feols_did_pp": 1.9176,
+        "feols_se_cluster_qtr_pp": 0.3224,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          1.269,
+          2.566
+        ],
+        "feols_p_cluster_qtr": 0,
+        "feols_se_hc1_pp": 0.2313,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 0.4347,
+        "dk_lag2_ci95": [
+          1.043,
+          2.792
+        ],
+        "dk_lag2_p": 0.0001,
+        "dk_lag4_se_pp": 0.5091,
+        "dk_lag4_ci95": [
+          0.893,
+          2.942
+        ],
+        "dk_lag4_p": 0.0005,
+        "halfyear_cluster_se_pp": 0.4109,
+        "halfyear_cluster_ci95": [
+          1.068,
+          2.768
+        ],
+        "halfyear_cluster_p": 0.0001,
+        "twfe_feglm_or": null,
+        "twfe_feglm_ci95": [
+          null,
+          null
+        ],
+        "twfe_feglm_p": null
+      },
+      "overlap_weighted_ato_strict_rdo": {
+        "n": 41971,
+        "feols_did_pp": 2.1743,
+        "feols_se_cluster_qtr_pp": 0.7152,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          0.736,
+          3.613
+        ],
+        "feols_p_cluster_qtr": 0.0039,
+        "feols_se_hc1_pp": 0.6531,
+        "feols_p_hc1": 0.0009,
+        "dk_lag2_se_pp": 0.8847,
+        "dk_lag2_ci95": [
+          0.394,
+          3.954
+        ],
+        "dk_lag2_p": 0.0177,
+        "dk_lag4_se_pp": 0.9958,
+        "dk_lag4_ci95": [
+          0.171,
+          4.178
+        ],
+        "dk_lag4_p": 0.034,
+        "halfyear_cluster_se_pp": 0.8694,
+        "halfyear_cluster_ci95": [
+          0.376,
+          3.973
+        ],
+        "halfyear_cluster_p": 0.02,
+        "twfe_feglm_or": null,
+        "twfe_feglm_ci95": [
+          null,
+          null
+        ],
+        "twfe_feglm_p": null
+      },
+      "entropy_balanced_explicit_opt": {
+        "n": 41971,
+        "feols_did_pp": 1.4136,
+        "feols_se_cluster_qtr_pp": 0.2583,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          0.894,
+          1.933
+        ],
+        "feols_p_cluster_qtr": 2e-06,
+        "feols_se_hc1_pp": 0.1931,
+        "feols_p_hc1": 0,
+        "dk_lag2_se_pp": 0.3313,
+        "dk_lag2_ci95": [
+          0.747,
+          2.08
+        ],
+        "dk_lag2_p": 0.0001,
+        "dk_lag4_se_pp": 0.3795,
+        "dk_lag4_ci95": [
+          0.65,
+          2.177
+        ],
+        "dk_lag4_p": 0.0005,
+        "halfyear_cluster_se_pp": 0.3331,
+        "halfyear_cluster_ci95": [
+          0.725,
+          2.103
+        ],
+        "halfyear_cluster_p": 0.0003,
+        "twfe_feglm_or": null,
+        "twfe_feglm_ci95": [
+          null,
+          null
+        ],
+        "twfe_feglm_p": null
+      },
+      "entropy_balanced_strict_rdo": {
+        "n": 41971,
+        "feols_did_pp": 1.2041,
+        "feols_se_cluster_qtr_pp": 0.5282,
+        "feols_df_cluster_qtr": 47,
+        "feols_ci95_cluster_qtr": [
+          0.142,
+          2.267
+        ],
+        "feols_p_cluster_qtr": 0.0272,
+        "feols_se_hc1_pp": 0.588,
+        "feols_p_hc1": 0.0406,
+        "dk_lag2_se_pp": 0.6257,
+        "dk_lag2_ci95": [
+          -0.055,
+          2.463
+        ],
+        "dk_lag2_p": 0.0603,
+        "dk_lag4_se_pp": 0.6977,
+        "dk_lag4_ci95": [
+          -0.199,
+          2.608
+        ],
+        "dk_lag4_p": 0.0909,
+        "halfyear_cluster_se_pp": 0.6056,
+        "halfyear_cluster_ci95": [
+          -0.049,
+          2.457
+        ],
+        "halfyear_cluster_p": 0.0588,
+        "twfe_feglm_or": null,
+        "twfe_feglm_ci95": [
+          null,
+          null
+        ],
+        "twfe_feglm_p": null
+      },
+      "entropy_balance_max_abs_mean_diff": 3.77e-06
+    },
+    "did_models": {
+      "explicit_opt_lpm_pp": 1.4913,
+      "explicit_opt_lpm_se_pp": 0.211,
+      "explicit_opt_lpm_ci_low": 1.078,
+      "explicit_opt_lpm_ci_high": 1.905,
+      "explicit_opt_lpm_p": 0,
+      "explicit_opt_logit_or": 3.2229,
+      "explicit_opt_logit_ci_low": 1.938,
+      "explicit_opt_logit_ci_high": 5.36,
+      "explicit_opt_logit_p": 7e-06,
+      "broad_opt_lpm_pp": 5.742,
+      "broad_opt_lpm_ci_low": 4.169,
+      "broad_opt_lpm_ci_high": 7.315,
+      "broad_opt_lpm_p": 0,
+      "strict_rdo_lpm_pp": 1.9235,
+      "strict_rdo_lpm_ci_low": 0.589,
+      "strict_rdo_lpm_ci_high": 3.258,
+      "strict_rdo_lpm_p": 0.0047,
+      "strict_rdo_logit_or": 1.3165,
+      "strict_rdo_logit_ci_low": 1.093,
+      "strict_rdo_logit_ci_high": 1.585,
+      "strict_rdo_logit_p": 0.0037
+    },
+    "parallel_trends_event_study": {
+      "ref_year": 2020,
+      "pre_2015_2019_wald_f_qtr": 1.298,
+      "pre_2015_2019_wald_p_qtr": 0.2808,
+      "pre_2015_2021_wald_f_qtr": 1.082,
+      "pre_2015_2021_wald_p_qtr": 0.3869,
+      "pre_2015_2021_wald_f_hc1": 1.335,
+      "pre_2015_2021_wald_p_hc1": 0.2374,
+      "yearly_estimates": {
+        "2015": {
+          "year": 2015,
+          "did_pp": -0.578,
+          "ci_low": -1.51,
+          "ci_high": 0.354,
+          "p": 0.2181
+        },
+        "2016": {
+          "year": 2016,
+          "did_pp": 0.208,
+          "ci_low": -0.401,
+          "ci_high": 0.818,
+          "p": 0.4947
+        },
+        "2017": {
+          "year": 2017,
+          "did_pp": -0.463,
+          "ci_low": -1.686,
+          "ci_high": 0.76,
+          "p": 0.4505
+        },
+        "2018": {
+          "year": 2018,
+          "did_pp": -0.35,
+          "ci_low": -1.468,
+          "ci_high": 0.768,
+          "p": 0.5323
+        },
+        "2019": {
+          "year": 2019,
+          "did_pp": -0.648,
+          "ci_low": -1.465,
+          "ci_high": 0.169,
+          "p": 0.1171
+        },
+        "2021": {
+          "year": 2021,
+          "did_pp": -0.117,
+          "ci_low": -0.764,
+          "ci_high": 0.531,
+          "p": 0.7188
+        },
+        "2022": {
+          "year": 2022,
+          "did_pp": 0.038,
+          "ci_low": -0.468,
+          "ci_high": 0.545,
+          "p": 0.8804
+        },
+        "2023": {
+          "year": 2023,
+          "did_pp": 0.441,
+          "ci_low": 0.027,
+          "ci_high": 0.855,
+          "p": 0.0374
+        },
+        "2024": {
+          "year": 2024,
+          "did_pp": 1.627,
+          "ci_low": 1.004,
+          "ci_high": 2.25,
+          "p": 0
+        },
+        "2025": {
+          "year": 2025,
+          "did_pp": 1.639,
+          "ci_low": 0.595,
+          "ci_high": 2.682,
+          "p": 0.0028
+        },
+        "2026": {
+          "year": 2026,
+          "did_pp": 2.154,
+          "ci_low": 1.568,
+          "ci_high": 2.739,
+          "p": 0
+        }
+      }
+    },
+    "parallel_trends_event_study_ref2019": {
+      "ref_year": 2019,
+      "pre_2015_2019_wald_f_qtr": 1.502,
+      "pre_2015_2019_wald_p_qtr": 0.2167,
+      "pre_2015_2021_wald_f_qtr": 1.082,
+      "pre_2015_2021_wald_p_qtr": 0.3869,
+      "pre_2015_2021_wald_f_hc1": 1.335,
+      "pre_2015_2021_wald_p_hc1": 0.2374,
+      "yearly_estimates": {
+        "2015": {
+          "year": 2015,
+          "did_pp": 0.07,
+          "ci_low": -1.026,
+          "ci_high": 1.166,
+          "p": 0.8989
+        },
+        "2016": {
+          "year": 2016,
+          "did_pp": 0.856,
+          "ci_low": 0.017,
+          "ci_high": 1.696,
+          "p": 0.0458
+        },
+        "2017": {
+          "year": 2017,
+          "did_pp": 0.185,
+          "ci_low": -1.168,
+          "ci_high": 1.539,
+          "p": 0.7842
+        },
+        "2018": {
+          "year": 2018,
+          "did_pp": 0.298,
+          "ci_low": -0.962,
+          "ci_high": 1.559,
+          "p": 0.6362
+        },
+        "2020": {
+          "year": 2020,
+          "did_pp": 0.648,
+          "ci_low": -0.169,
+          "ci_high": 1.465,
+          "p": 0.1171
+        },
+        "2021": {
+          "year": 2021,
+          "did_pp": 0.531,
+          "ci_low": -0.339,
+          "ci_high": 1.401,
+          "p": 0.2252
+        },
+        "2022": {
+          "year": 2022,
+          "did_pp": 0.686,
+          "ci_low": -0.086,
+          "ci_high": 1.458,
+          "p": 0.0804
+        },
+        "2023": {
+          "year": 2023,
+          "did_pp": 1.089,
+          "ci_low": 0.375,
+          "ci_high": 1.803,
+          "p": 0.0036
+        },
+        "2024": {
+          "year": 2024,
+          "did_pp": 2.275,
+          "ci_low": 1.421,
+          "ci_high": 3.129,
+          "p": 0
+        },
+        "2025": {
+          "year": 2025,
+          "did_pp": 2.287,
+          "ci_low": 1.093,
+          "ci_high": 3.481,
+          "p": 0.0004
+        },
+        "2026": {
+          "year": 2026,
+          "did_pp": 2.802,
+          "ci_low": 1.976,
+          "ci_high": 3.627,
+          "p": 0
+        }
+      }
+    },
+    "parallel_trends_event_study_ref2021": {
+      "ref_year": 2021,
+      "pre_2015_2019_wald_f_qtr": 1.211,
+      "pre_2015_2019_wald_p_qtr": 0.3189,
+      "pre_2015_2021_wald_f_qtr": 1.082,
+      "pre_2015_2021_wald_p_qtr": 0.3869,
+      "pre_2015_2021_wald_f_hc1": 1.335,
+      "pre_2015_2021_wald_p_hc1": 0.2374,
+      "yearly_estimates": {
+        "2015": {
+          "year": 2015,
+          "did_pp": -0.462,
+          "ci_low": -1.44,
+          "ci_high": 0.516,
+          "p": 0.347
+        },
+        "2016": {
+          "year": 2016,
+          "did_pp": 0.325,
+          "ci_low": -0.354,
+          "ci_high": 1.003,
+          "p": 0.3402
+        },
+        "2017": {
+          "year": 2017,
+          "did_pp": -0.346,
+          "ci_low": -1.605,
+          "ci_high": 0.912,
+          "p": 0.5827
+        },
+        "2018": {
+          "year": 2018,
+          "did_pp": -0.233,
+          "ci_low": -1.39,
+          "ci_high": 0.924,
+          "p": 0.687
+        },
+        "2019": {
+          "year": 2019,
+          "did_pp": -0.531,
+          "ci_low": -1.401,
+          "ci_high": 0.339,
+          "p": 0.2252
+        },
+        "2020": {
+          "year": 2020,
+          "did_pp": 0.117,
+          "ci_low": -0.531,
+          "ci_high": 0.764,
+          "p": 0.7188
+        },
+        "2022": {
+          "year": 2022,
+          "did_pp": 0.155,
+          "ci_low": -0.439,
+          "ci_high": 0.749,
+          "p": 0.6029
+        },
+        "2023": {
+          "year": 2023,
+          "did_pp": 0.558,
+          "ci_low": 0.042,
+          "ci_high": 1.073,
+          "p": 0.0346
+        },
+        "2024": {
+          "year": 2024,
+          "did_pp": 1.743,
+          "ci_low": 1.055,
+          "ci_high": 2.432,
+          "p": 1e-05
+        },
+        "2025": {
+          "year": 2025,
+          "did_pp": 1.755,
+          "ci_low": 0.67,
+          "ci_high": 2.841,
+          "p": 0.0021
+        },
+        "2026": {
+          "year": 2026,
+          "did_pp": 2.27,
+          "ci_low": 1.613,
+          "ci_high": 2.927,
+          "p": 0
+        }
+      }
+    },
+    "parallel_trends_broad_opt": {
+      "ref_year": 2020,
+      "pre_2015_2019_wald_f_qtr": 2.861,
+      "pre_2015_2019_wald_p_qtr": 0.0246,
+      "pre_2015_2021_wald_f_qtr": 3.501,
+      "pre_2015_2021_wald_p_qtr": 0.0061,
+      "pre_2015_2021_wald_f_hc1": 2.617,
+      "pre_2015_2021_wald_p_hc1": 0.0155,
+      "yearly_estimates": {
+        "2015": {
+          "year": 2015,
+          "did_pp": -6.117,
+          "ci_low": -11.515,
+          "ci_high": -0.719,
+          "p": 0.0272
+        },
+        "2016": {
+          "year": 2016,
+          "did_pp": -3.933,
+          "ci_low": -7.47,
+          "ci_high": -0.395,
+          "p": 0.0301
+        },
+        "2017": {
+          "year": 2017,
+          "did_pp": -5.386,
+          "ci_low": -9.027,
+          "ci_high": -1.745,
+          "p": 0.0046
+        },
+        "2018": {
+          "year": 2018,
+          "did_pp": -2.607,
+          "ci_low": -6.145,
+          "ci_high": 0.932,
+          "p": 0.145
+        },
+        "2019": {
+          "year": 2019,
+          "did_pp": -2.12,
+          "ci_low": -5.617,
+          "ci_high": 1.377,
+          "p": 0.2286
+        },
+        "2021": {
+          "year": 2021,
+          "did_pp": -0.459,
+          "ci_low": -4.138,
+          "ci_high": 3.22,
+          "p": 0.8029
+        },
+        "2022": {
+          "year": 2022,
+          "did_pp": -0.294,
+          "ci_low": -3.911,
+          "ci_high": 3.324,
+          "p": 0.871
+        },
+        "2023": {
+          "year": 2023,
+          "did_pp": 1.429,
+          "ci_low": -1.977,
+          "ci_high": 4.836,
+          "p": 0.4029
+        },
+        "2024": {
+          "year": 2024,
+          "did_pp": 4.532,
+          "ci_low": 1.117,
+          "ci_high": 7.947,
+          "p": 0.0104
+        },
+        "2025": {
+          "year": 2025,
+          "did_pp": 2.697,
+          "ci_low": -0.638,
+          "ci_high": 6.032,
+          "p": 0.1105
+        },
+        "2026": {
+          "year": 2026,
+          "did_pp": 5.327,
+          "ci_low": 2.045,
+          "ci_high": 8.608,
+          "p": 0.002
+        }
+      }
+    },
+    "parallel_trends_strict_rdo": {
+      "ref_year": 2020,
+      "pre_2015_2019_wald_f_qtr": 0.756,
+      "pre_2015_2019_wald_p_qtr": 0.5859,
+      "pre_2015_2021_wald_f_qtr": 0.683,
+      "pre_2015_2021_wald_p_qtr": 0.6638,
+      "pre_2015_2021_wald_f_hc1": 0.482,
+      "pre_2015_2021_wald_p_hc1": 0.8221,
+      "yearly_estimates": {
+        "2015": {
+          "year": 2015,
+          "did_pp": -2.526,
+          "ci_low": -6.301,
+          "ci_high": 1.249,
+          "p": 0.1847
+        },
+        "2016": {
+          "year": 2016,
+          "did_pp": -0.437,
+          "ci_low": -3.172,
+          "ci_high": 2.298,
+          "p": 0.7494
+        },
+        "2017": {
+          "year": 2017,
+          "did_pp": -1.688,
+          "ci_low": -4.564,
+          "ci_high": 1.189,
+          "p": 0.2437
+        },
+        "2018": {
+          "year": 2018,
+          "did_pp": -1.18,
+          "ci_low": -3.829,
+          "ci_high": 1.469,
+          "p": 0.3747
+        },
+        "2019": {
+          "year": 2019,
+          "did_pp": -0.354,
+          "ci_low": -3.464,
+          "ci_high": 2.757,
+          "p": 0.82
+        },
+        "2021": {
+          "year": 2021,
+          "did_pp": -1.406,
+          "ci_low": -4.2,
+          "ci_high": 1.388,
+          "p": 0.3166
+        },
+        "2022": {
+          "year": 2022,
+          "did_pp": -3.538,
+          "ci_low": -6.674,
+          "ci_high": -0.402,
+          "p": 0.0278
+        },
+        "2023": {
+          "year": 2023,
+          "did_pp": -0.546,
+          "ci_low": -3.183,
+          "ci_high": 2.09,
+          "p": 0.6786
+        },
+        "2024": {
+          "year": 2024,
+          "did_pp": 1.328,
+          "ci_low": -1.387,
+          "ci_high": 4.042,
+          "p": 0.3302
+        },
+        "2025": {
+          "year": 2025,
+          "did_pp": 1.724,
+          "ci_low": -1.181,
+          "ci_high": 4.63,
+          "p": 0.2385
+        },
+        "2026": {
+          "year": 2026,
+          "did_pp": 3.608,
+          "ci_low": 0.713,
+          "ci_high": 6.504,
+          "p": 0.0157
+        }
+      }
+    },
+    "parallel_trends_strict_rdo_ref2019": {
+      "ref_year": 2019,
+      "pre_2015_2019_wald_f_qtr": 0.766,
+      "pre_2015_2019_wald_p_qtr": 0.5527,
+      "pre_2015_2021_wald_f_qtr": 0.683,
+      "pre_2015_2021_wald_p_qtr": 0.6638,
+      "pre_2015_2021_wald_f_hc1": 0.482,
+      "pre_2015_2021_wald_p_hc1": 0.8221,
+      "yearly_estimates": {
+        "2015": {
+          "year": 2015,
+          "did_pp": -2.172,
+          "ci_low": -5.719,
+          "ci_high": 1.375,
+          "p": 0.2241
+        },
+        "2016": {
+          "year": 2016,
+          "did_pp": -0.083,
+          "ci_low": -2.495,
+          "ci_high": 2.329,
+          "p": 0.9451
+        },
+        "2017": {
+          "year": 2017,
+          "did_pp": -1.334,
+          "ci_low": -3.9,
+          "ci_high": 1.232,
+          "p": 0.3009
+        },
+        "2018": {
+          "year": 2018,
+          "did_pp": -0.826,
+          "ci_low": -3.128,
+          "ci_high": 1.476,
+          "p": 0.4738
+        },
+        "2020": {
+          "year": 2020,
+          "did_pp": 0.354,
+          "ci_low": -2.757,
+          "ci_high": 3.464,
+          "p": 0.82
+        },
+        "2021": {
+          "year": 2021,
+          "did_pp": -1.052,
+          "ci_low": -3.505,
+          "ci_high": 1.401,
+          "p": 0.3925
+        },
+        "2022": {
+          "year": 2022,
+          "did_pp": -3.184,
+          "ci_low": -6.018,
+          "ci_high": -0.351,
+          "p": 0.0284
+        },
+        "2023": {
+          "year": 2023,
+          "did_pp": -0.193,
+          "ci_low": -2.466,
+          "ci_high": 2.081,
+          "p": 0.8653
+        },
+        "2024": {
+          "year": 2024,
+          "did_pp": 1.682,
+          "ci_low": -0.678,
+          "ci_high": 4.042,
+          "p": 0.1584
+        },
+        "2025": {
+          "year": 2025,
+          "did_pp": 2.078,
+          "ci_low": -0.504,
+          "ci_high": 4.66,
+          "p": 0.1121
+        },
+        "2026": {
+          "year": 2026,
+          "did_pp": 3.962,
+          "ci_low": 1.385,
+          "ci_high": 6.54,
+          "p": 0.0033
+        }
+      }
+    },
+    "parallel_trends_strict_rdo_ref2021": {
+      "ref_year": 2021,
+      "pre_2015_2019_wald_f_qtr": 0.656,
+      "pre_2015_2019_wald_p_qtr": 0.6586,
+      "pre_2015_2021_wald_f_qtr": 0.683,
+      "pre_2015_2021_wald_p_qtr": 0.6638,
+      "pre_2015_2021_wald_f_hc1": 0.482,
+      "pre_2015_2021_wald_p_hc1": 0.8221,
+      "yearly_estimates": {
+        "2015": {
+          "year": 2015,
+          "did_pp": -1.12,
+          "ci_low": -4.385,
+          "ci_high": 2.145,
+          "p": 0.4936
+        },
+        "2016": {
+          "year": 2016,
+          "did_pp": 0.969,
+          "ci_low": -0.992,
+          "ci_high": 2.93,
+          "p": 0.3251
+        },
+        "2017": {
+          "year": 2017,
+          "did_pp": -0.282,
+          "ci_low": -2.439,
+          "ci_high": 1.875,
+          "p": 0.7938
+        },
+        "2018": {
+          "year": 2018,
+          "did_pp": 0.226,
+          "ci_low": -1.611,
+          "ci_high": 2.063,
+          "p": 0.8056
+        },
+        "2019": {
+          "year": 2019,
+          "did_pp": 1.052,
+          "ci_low": -1.401,
+          "ci_high": 3.505,
+          "p": 0.3925
+        },
+        "2020": {
+          "year": 2020,
+          "did_pp": 1.406,
+          "ci_low": -1.388,
+          "ci_high": 4.2,
+          "p": 0.3166
+        },
+        "2022": {
+          "year": 2022,
+          "did_pp": -2.132,
+          "ci_low": -4.614,
+          "ci_high": 0.349,
+          "p": 0.0905
+        },
+        "2023": {
+          "year": 2023,
+          "did_pp": 0.86,
+          "ci_low": -0.951,
+          "ci_high": 2.67,
+          "p": 0.3444
+        },
+        "2024": {
+          "year": 2024,
+          "did_pp": 2.734,
+          "ci_low": 0.809,
+          "ci_high": 4.659,
+          "p": 0.0063
+        },
+        "2025": {
+          "year": 2025,
+          "did_pp": 3.13,
+          "ci_low": 0.949,
+          "ci_high": 5.312,
+          "p": 0.0059
+        },
+        "2026": {
+          "year": 2026,
+          "did_pp": 5.015,
+          "ci_low": 2.845,
+          "ci_high": 7.184,
+          "p": 0
+        }
+      }
+    },
+    "validation_400": {
+      "n": 400,
+      "ht_ppv_pct": 79,
+      "ht_sensitivity_pct": 91.0302,
+      "ht_specificity_pct": 99.4852
+    },
+    "us_x_industry_interaction": {
+      "three_way_pp": 4.9288,
+      "three_way_se_pp": 1.079,
+      "three_way_ci95": [
+        2.758,
+        7.099
+      ],
+      "three_way_p": 0,
+      "confirmed_location_n": 28733,
+      "confirmed_three_way_pp": 4.9684,
+      "confirmed_three_way_se_pp": 1.0455,
+      "confirmed_three_way_ci95": [
+        2.865,
+        7.072
+      ],
+      "confirmed_three_way_p": 0
+    },
+    "quantile_models": {
+      "enrollment_rdo_delta": 36,
+      "enrollment_rdo_se": 3.874,
+      "enrollment_rdo_ci_low": 28.41,
+      "enrollment_rdo_ci_high": 43.59,
+      "enrollment_rdo_p": 0,
+      "enrollment_actual_n": 13281,
+      "enrollment_actual_rdo_delta": 34,
+      "enrollment_actual_rdo_se": 4.3544,
+      "enrollment_actual_rdo_ci_low": 25.47,
+      "enrollment_actual_rdo_ci_high": 42.53,
+      "enrollment_actual_rdo_p": 0,
+      "duration_rdo_delta_mo": 0.66,
+      "duration_rdo_se": 0.7242,
+      "duration_rdo_ci_low": -0.76,
+      "duration_rdo_ci_high": 2.08,
+      "duration_rdo_p": 0.3621,
+      "duration_actual_n": 12782,
+      "duration_actual_rdo_delta_mo": 0.13,
+      "duration_actual_rdo_se": 1.2899,
+      "duration_actual_rdo_ci_low": -2.4,
+      "duration_actual_rdo_ci_high": 2.66,
+      "duration_actual_rdo_p": 0.9197
+    },
+    "layerB_summary": {
+      "n_reported_dr": 98,
+      "overall_reported_median_dr_pct": 24,
+      "overall_reported_boot_ci95": [
+        18,
+        26
+      ],
+      "marketed_only_n_reported_dr": 94,
+      "marketed_only_median_dr_pct": 23.5,
+      "marketed_only_boot_ci95": [
+        15.99,
+        27.5
+      ],
+      "oral_sm_median_dr_pct": 24,
+      "oral_sm_median_di_pct": 49,
+      "all_nme_median_dc_pct": 10.5,
+      "km_post_rdo_24m": {
+        "cum_inc_pct": 15.83,
+        "ci95": [
+          9.36,
+          21.84
+        ]
+      },
+      "km_post_rdo_36m": {
+        "cum_inc_pct": 18.49,
+        "ci95": [
+          11.48,
+          24.94
+        ]
+      },
+      "km_ema_auth_24m": {
+        "cum_inc_pct": 72.4,
+        "ci95": [
+          63.53,
+          79.12
+        ]
+      },
+      "km_ema_auth_36m": {
+        "cum_inc_pct": 78.88,
+        "ci95": [
+          70.25,
+          85.01
+        ]
+      },
+      "ema_active_n": 112,
+      "ema_hl_lag_mo": 9.59,
+      "ema_hl_ci_low": 7.82,
+      "ema_hl_ci_high": 11.61,
+      "ema_wilcox_p": 0,
+      "ema_excl_blenrep_med_lag_mo": 8.97,
+      "ema_ever_n": 117,
+      "ema_ever_hl_lag_mo": 9.56,
+      "ema_ever_hl_ci_low": 7.8,
+      "ema_ever_hl_ci_high": 11.58
+    }
+  },
+  "python_r_parity": {
+    "n_checks": 24,
+    "max_abs_delta": 0.0001,
+    "all_pass": true,
+    "details": [
+      {
+        "metric": "twfe_explicit_opt_did_pp",
+        "python": 1.5512,
+        "r": 1.5512,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "twfe_explicit_opt_se_qtr_pp",
+        "python": 0.28,
+        "r": 0.28,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "twfe_explicit_opt_no_tm_did_pp",
+        "python": 1.5433,
+        "r": 1.5433,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "twfe_strict_rdo_did_pp",
+        "python": 1.8835,
+        "r": 1.8835,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "twfe_strict_rdo_se_qtr_pp",
+        "python": 0.7483,
+        "r": 0.7484,
+        "abs_delta": 0.0001
+      },
+      {
+        "metric": "twfe_pure_matched_rdo_did_pp",
+        "python": 1.2244,
+        "r": 1.2244,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "its_explicit_opt_level_shift_pp",
+        "python": -0.0624,
+        "r": -0.0624,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "its_explicit_opt_slope_change_pp",
+        "python": 0.1059,
+        "r": 0.1059,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "its_strict_rdo_slope_change_pp",
+        "python": 0.0847,
+        "r": 0.0847,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "its_broad_opt_slope_change_pp",
+        "python": -0.2537,
+        "r": -0.2537,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "did_explicit_opt_lpm_pp",
+        "python": 1.4913,
+        "r": 1.4913,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "did_strict_rdo_lpm_pp",
+        "python": 1.9235,
+        "r": 1.9235,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "val400_ht_ppv_pct",
+        "python": 79.0,
+        "r": 79.0,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "val400_ht_sensitivity_pct",
+        "python": 91.0302,
+        "r": 91.0302,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "qr_layerA_rdo_delta_enrollment",
+        "python": 36.0,
+        "r": 36.0,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "qr_layerA_rdo_delta_duration_mo",
+        "python": 0.66,
+        "r": 0.66,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "layerB_reported_overall_median_dr_pct",
+        "python": 24.0,
+        "r": 24.0,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "layerB_oral_sm_median_dr_pct",
+        "python": 24.0,
+        "r": 24.0,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "layerB_oral_sm_median_di_pct",
+        "python": 49.0,
+        "r": 49.0,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "layerB_all_nme_median_dc_pct",
+        "python": 10.5,
+        "r": 10.5,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "layerB_km_post_rdo_24m_pct",
+        "python": 15.83,
+        "r": 15.83,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "layerB_km_post_rdo_36m_pct",
+        "python": 18.49,
+        "r": 18.49,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "layerB_km_ema_auth_24m_pct",
+        "python": 72.4,
+        "r": 72.4,
+        "abs_delta": 0.0
+      },
+      {
+        "metric": "layerB_km_ema_auth_36m_pct",
+        "python": 78.88,
+        "r": 78.88,
+        "abs_delta": 0.0
+      }
+    ]
+  }
+}
